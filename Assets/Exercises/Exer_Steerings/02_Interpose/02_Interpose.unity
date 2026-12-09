@@ -248,7 +248,7 @@ MonoBehaviour:
   maxSpeed: 40
   maxTorque: 360
   maxAngularSpeed: 90
-  rotationalPolicy: 4
+  rotationalPolicy: 2
   rotationalPolicyTarget: {fileID: 1925891154}
   policyToleranceRadius: 2
   policySlowdownRadius: 30

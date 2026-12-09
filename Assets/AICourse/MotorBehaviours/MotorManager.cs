@@ -59,7 +59,8 @@ namespace MotorBehaviours
         // Internal state tracking (public so behaviours can read it, but hidden from inspector)
         [HideInInspector] public Vector3 currentVelocity = Vector3.zero;
         [HideInInspector] public float currentAngularSpeed = 0f;
-        public float currentSpeed => currentVelocity.magnitude;
+        public float currentSpeed => currentVelocity.magnitude; // alias for currentVelocity.magnitude 
+        public float speed => currentVelocity.magnitude;  // another alias for currentVelocity.magnitude 
 
         private bool anyLinearBehaviourSpoke = false;
 

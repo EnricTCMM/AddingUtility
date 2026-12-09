@@ -190,7 +190,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: c4e63558ccbde0645addb4194e9fed2a, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.9245283, g: 0.66878027, b: 0.42301533, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -1036,7 +1036,7 @@ GameObject:
   - component: {fileID: 927910494}
   - component: {fileID: 927910493}
   m_Layer: 0
-  m_Name: TheChicks
+  m_Name: TheBrood
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
