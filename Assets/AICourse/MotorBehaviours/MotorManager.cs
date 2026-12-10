@@ -70,6 +70,8 @@ namespace MotorBehaviours
         private Rigidbody2D rb2D;
         private Rigidbody rb3D;
 
+        public ulong currentStep = 0;
+
         void Awake()
         {
             rb2D = GetComponent<Rigidbody2D>();
@@ -210,6 +212,8 @@ namespace MotorBehaviours
         void FixedUpdate()
         {
             if (!isActive) return;
+            
+            currentStep++;
             
             // 1. GATHER LINEAR FORCES: Check active components, arbitrate and blend
             Vector3 finalLinearForce = CalculateLinearForce();

@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 3e1ae6fe02c1ff7438dae768905010ba
+guid: 48f688d55012d5742a34b47881ca4a5b
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 3184159518366690391
-    second: Sheep_0
+      213: -6897998946529238708
+    second: bacteria_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -96,17 +96,30 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Sheep_0
+      name: bacteria_0
       rect:
         serializedVersion: 2
-        x: 1
-        y: 0
-        width: 2019
-        height: 1706
+        x: 5
+        y: 9
+        width: 2542
+        height: 1209
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 75cec682638603c20800000000000000
-      internalID: 3184159518366690391
+      spriteID: c412b1b51826540a0800000000000000
+      internalID: -6897998946529238708
       vertices: []
       indices: 
       edges: []
@@ -135,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Sheep_0: 3184159518366690391
+      bacteria_0: -6897998946529238708
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

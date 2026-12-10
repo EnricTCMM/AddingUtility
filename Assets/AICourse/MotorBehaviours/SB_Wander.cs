@@ -1,4 +1,5 @@
-﻿using UnityEngine;
+﻿using AICourse.Utilities;
+using UnityEngine;
 
 namespace MotorBehaviours
 {
@@ -22,12 +23,21 @@ namespace MotorBehaviours
 
         // Internal state
         private float wanderTargetOrientation = 0f;
+        private ulong lastStep;
+        
         // Stored for Gizmo drawing
         private Vector3 circleCenter;
         private Vector3 surrogateTargetPosition;
 
         public override Vector3? GetDesiredVelocity(MotorManager me)
         {
+            if (me.currentStep != lastStep + 1)
+            {
+                if (me.currentVelocity.magnitude>0.01f) wanderTargetOrientation = Utils.VectorToOrientation(me.currentVelocity);
+                else wanderTargetOrientation = me.transform.eulerAngles.z;
+            }
+            lastStep = me.currentStep;
+            
             // 1. Change the target orientation using a Binomial distribution
             // (Random.value - Random.value) produces a number between -1 and 1, 
             // but values closer to 0 are more likely. This makes the wander less erratic.
