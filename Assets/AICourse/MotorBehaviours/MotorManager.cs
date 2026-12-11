@@ -261,7 +261,7 @@ namespace MotorBehaviours
                 Vector3? desiredVelocity = behaviour.GetDesiredVelocity(this);
                 if (desiredVelocity == null)
                 {
-                    Debug.Log(behaviour.GetType().Name + " abstains");
+                    // Debug.Log(behaviour.GetType().Name + " abstains");
                     continue;
                 }
                 
