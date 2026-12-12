@@ -1,0 +1,1768 @@
+fileFormatVersion: 2
+guid: 3a976f71e1dc44140ad511e7a74d5fa6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7301001056518564847
+    second: RoboticFootball_0
+  - first:
+      213: 7986218791099994653
+    second: RoboticFootball_1
+  - first:
+      213: 218418455729191765
+    second: RoboticFootball_2
+  - first:
+      213: -7813070803755729893
+    second: RoboticFootball_3
+  - first:
+      213: -6176631305187963900
+    second: RoboticFootball_4
+  - first:
+      213: 6907363739772837142
+    second: RoboticFootball_5
+  - first:
+      213: -1615198351553545322
+    second: RoboticFootball_6
+  - first:
+      213: -788785502616971993
+    second: RoboticFootball_7
+  - first:
+      213: 2418512019010724993
+    second: RoboticFootball_8
+  - first:
+      213: 360671456001355562
+    second: RoboticFootball_9
+  - first:
+      213: -5559977735656498038
+    second: RoboticFootball_10
+  - first:
+      213: -6823246784665346551
+    second: RoboticFootball_11
+  - first:
+      213: 6920157573251918838
+    second: RoboticFootball_12
+  - first:
+      213: -7200257400803533157
+    second: RoboticFootball_13
+  - first:
+      213: -3428661668330492133
+    second: RoboticFootball_14
+  - first:
+      213: 7537970219073416984
+    second: RoboticFootball_15
+  - first:
+      213: 9047702555343669577
+    second: RoboticFootball_16
+  - first:
+      213: -5193029875042201452
+    second: RoboticFootball_17
+  - first:
+      213: -4527631723772420035
+    second: RoboticFootball_18
+  - first:
+      213: -2500834271602235891
+    second: RoboticFootball_19
+  - first:
+      213: -1433908554214027288
+    second: RoboticFootball_20
+  - first:
+      213: -1537488428917546642
+    second: RoboticFootball_21
+  - first:
+      213: 3167410202052523668
+    second: RoboticFootball_22
+  - first:
+      213: -4664608597599330622
+    second: RoboticFootball_23
+  - first:
+      213: -7387261159747971455
+    second: RoboticFootball_24
+  - first:
+      213: -7879997755780387496
+    second: RoboticFootball_25
+  - first:
+      213: -1291209334729120331
+    second: RoboticFootball_26
+  - first:
+      213: 2106163639650953599
+    second: RoboticFootball_27
+  - first:
+      213: -3325259943995407070
+    second: RoboticFootball_28
+  - first:
+      213: 6913958967024245911
+    second: RoboticFootball_29
+  - first:
+      213: -6966561402988329127
+    second: RoboticFootball_30
+  - first:
+      213: -937839179863072623
+    second: RoboticFootball_31
+  - first:
+      213: -8429672186834594369
+    second: RoboticFootball_32
+  - first:
+      213: -7089483311444800785
+    second: RoboticFootball_33
+  - first:
+      213: 8532817503990158759
+    second: RoboticFootball_34
+  - first:
+      213: -522892158407111781
+    second: RoboticFootball_35
+  - first:
+      213: 2504371874982965468
+    second: RoboticFootball_36
+  - first:
+      213: 8786251027873984292
+    second: RoboticFootball_37
+  - first:
+      213: 8283968637441330974
+    second: RoboticFootball_38
+  - first:
+      213: 937852534360985863
+    second: RoboticFootball_39
+  - first:
+      213: -6414860959912793341
+    second: RoboticFootball_40
+  - first:
+      213: 5507214837800848962
+    second: RoboticFootball_41
+  - first:
+      213: -2990802226488002172
+    second: RoboticFootball_42
+  - first:
+      213: 5586849902266196173
+    second: RoboticFootball_43
+  - first:
+      213: -7997118927234589592
+    second: RoboticFootball_44
+  - first:
+      213: -5349420714864578052
+    second: RoboticFootball_45
+  - first:
+      213: -4442914761408057222
+    second: RoboticFootball_46
+  - first:
+      213: 1341199278180677141
+    second: RoboticFootball_47
+  - first:
+      213: -1121217883704612506
+    second: RoboticFootball_48
+  - first:
+      213: 6509003137963269989
+    second: RoboticFootball_49
+  - first:
+      213: -7707460080072733002
+    second: RoboticFootball_50
+  - first:
+      213: 2493046055591554102
+    second: RoboticFootball_51
+  - first:
+      213: -8678532809144446002
+    second: RoboticFootball_52
+  - first:
+      213: 8613608472852358887
+    second: RoboticFootball_53
+  - first:
+      213: -8760232679490270826
+    second: RoboticFootball_54
+  - first:
+      213: 4731378867702615269
+    second: RoboticFootball_55
+  - first:
+      213: 6445464885870410649
+    second: RoboticFootball_56
+  - first:
+      213: 1727386625990109228
+    second: RoboticFootball_57
+  - first:
+      213: -1336258741937577025
+    second: RoboticFootball_58
+  - first:
+      213: 5945909383444412469
+    second: RoboticFootball_59
+  - first:
+      213: 1105925864180771751
+    second: RoboticFootball_60
+  - first:
+      213: 2169261789721518437
+    second: RoboticFootball_61
+  - first:
+      213: 9111592660908635038
+    second: RoboticFootball_62
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: RoboticFootball_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feb6a8e47cd525560800000000000000
+      internalID: 7301001056518564847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_1
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 1006
+        width: 105
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d12901e7dafb4de60800000000000000
+      internalID: 7986218791099994653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_2
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 992
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55bb022ad6af70300800000000000000
+      internalID: 218418455729191765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_3
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 991
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1cf929df75629390800000000000000
+      internalID: -7813070803755729893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_4
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 992
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40cc6b99d82384aa0800000000000000
+      internalID: -6176631305187963900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_5
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 996
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61dd29b79b2ebdf50800000000000000
+      internalID: 6907363739772837142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_6
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 986
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69bbadd28a9a599e0800000000000000
+      internalID: -1615198351553545322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_7
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 992
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7259988b3cbad05f0800000000000000
+      internalID: -788785502616971993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_8
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 990
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 184a5221ed7409120800000000000000
+      internalID: 2418512019010724993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_9
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 1004
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2f659f37cc510500800000000000000
+      internalID: 360671456001355562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_10
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 986
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8c1d1b15bdf6d2b0800000000000000
+      internalID: -5559977735656498038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_11
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 998
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90e12315335fe41a0800000000000000
+      internalID: -6823246784665346551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_12
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 990
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fbe867f5a6590060800000000000000
+      internalID: 6920157573251918838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_13
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 1012
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9e5ab5ea0c831c90800000000000000
+      internalID: -7200257400803533157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_14
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 1007
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1fa924e062fa60d0800000000000000
+      internalID: -3428661668330492133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_15
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 997
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81f2853f9ff3c9860800000000000000
+      internalID: 7537970219073416984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_16
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 1013
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94947ac8985ef8d70800000000000000
+      internalID: 9047702555343669577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_17
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 994
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4905e1ea7d6aee7b0800000000000000
+      internalID: -5193029875042201452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_18
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 1010
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3061c68fee9a21c0800000000000000
+      internalID: -4527631723772420035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_19
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 1006
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d06a60fda704b4dd0800000000000000
+      internalID: -2500834271602235891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_20
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 994
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8efcda164cbb91ce0800000000000000
+      internalID: -1433908554214027288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_21
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 987
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e61a81c7b6eb9aae0800000000000000
+      internalID: -1537488428917546642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_22
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 1005
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 496f94f0cc6e4fb20800000000000000
+      internalID: 3167410202052523668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_23
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 994
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cedbd3d13bf34fb0800000000000000
+      internalID: -4664608597599330622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_24
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 988
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1869e265d1d2b7990800000000000000
+      internalID: -7387261159747971455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_25
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 1002
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85da5d78acf94a290800000000000000
+      internalID: -7879997755780387496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_26
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 989
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b56dc083f3b41ee0800000000000000
+      internalID: -1291209334729120331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_27
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 996
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f792d3cdba89a3d10800000000000000
+      internalID: 2106163639650953599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_28
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 994
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 225815ce2bd4ad1d0800000000000000
+      internalID: -3325259943995407070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_29
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 984
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79c5b1d7c0153ff50800000000000000
+      internalID: 6913958967024245911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_30
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 880
+        width: 32
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9570fec705dc15f90800000000000000
+      internalID: -6966561402988329127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_31
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 1004
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19061db1c302cf2f0800000000000000
+      internalID: -937839179863072623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_32
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 992
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb5dbb2fec9c30b80800000000000000
+      internalID: -8429672186834594369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_33
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 982
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feac54c6d781d9d90800000000000000
+      internalID: -7089483311444800785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_34
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 981
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a59192af48aa6670800000000000000
+      internalID: 8532817503990158759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_35
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 977
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9b8e423a505eb8f0800000000000000
+      internalID: -522892158407111781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_36
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 981
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd0b6d993f051c220800000000000000
+      internalID: 2504371874982965468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_37
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 966
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42fe6df12c80fe970800000000000000
+      internalID: 8786251027873984292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_38
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 971
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1fca2dd59196f270800000000000000
+      internalID: 8283968637441330974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_39
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 969
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 701594a39ebe30d00800000000000000
+      internalID: 937852534360985863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_40
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 971
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30b60e0c1f5d9f6a0800000000000000
+      internalID: -6414860959912793341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_41
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 966
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24e41ec67be8d6c40800000000000000
+      internalID: 5507214837800848962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_42
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 970
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4893cb098398e76d0800000000000000
+      internalID: -2990802226488002172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_43
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 968
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc0a00eb26a788d40800000000000000
+      internalID: 5586849902266196173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_44
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 965
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86c11abc4b6840190800000000000000
+      internalID: -7997118927234589592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_45
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 963
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf17168c33a03c5b0800000000000000
+      internalID: -5349420714864578052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_46
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 960
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a70fee660989752c0800000000000000
+      internalID: -4442914761408057222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_47
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 954
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51638f433a5ec9210800000000000000
+      internalID: 1341199278180677141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_48
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 964
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 669a8f57642a070f0800000000000000
+      internalID: -1121217883704612506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_49
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 962
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56f14382edf945a50800000000000000
+      internalID: 6509003137963269989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_50
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 959
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bec2ce94e9990590800000000000000
+      internalID: -7707460080072733002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_51
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 958
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63c2938cd24199220800000000000000
+      internalID: 2493046055591554102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_52
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 960
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec35f531468af8780800000000000000
+      internalID: -8678532809144446002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_53
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 956
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e6e8aae44fa98770800000000000000
+      internalID: 8613608472852358887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_54
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 927
+        width: 18
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 699c63daac66d6680800000000000000
+      internalID: -8760232679490270826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_55
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 951
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec4433230c39a140800000000000000
+      internalID: 4731378867702615269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_56
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 954
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99b3f860a24e27950800000000000000
+      internalID: 6445464885870410649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_57
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 953
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c28a6e7fbf8e8f710800000000000000
+      internalID: 1727386625990109228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_58
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 938
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb3ecc601c7a47de0800000000000000
+      internalID: -1336258741937577025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_59
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 942
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 538bddad41d148250800000000000000
+      internalID: 5945909383444412469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_60
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 932
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ab696ac6b9095f00800000000000000
+      internalID: 1105925864180771751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_61
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 915
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 561ed21ca14ca1e10800000000000000
+      internalID: 2169261789721518437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoboticFootball_62
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 5
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e93f383ff31e27e70800000000000000
+      internalID: 9111592660908635038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      RoboticFootball_0: 7301001056518564847
+      RoboticFootball_1: 7986218791099994653
+      RoboticFootball_10: -5559977735656498038
+      RoboticFootball_11: -6823246784665346551
+      RoboticFootball_12: 6920157573251918838
+      RoboticFootball_13: -7200257400803533157
+      RoboticFootball_14: -3428661668330492133
+      RoboticFootball_15: 7537970219073416984
+      RoboticFootball_16: 9047702555343669577
+      RoboticFootball_17: -5193029875042201452
+      RoboticFootball_18: -4527631723772420035
+      RoboticFootball_19: -2500834271602235891
+      RoboticFootball_2: 218418455729191765
+      RoboticFootball_20: -1433908554214027288
+      RoboticFootball_21: -1537488428917546642
+      RoboticFootball_22: 3167410202052523668
+      RoboticFootball_23: -4664608597599330622
+      RoboticFootball_24: -7387261159747971455
+      RoboticFootball_25: -7879997755780387496
+      RoboticFootball_26: -1291209334729120331
+      RoboticFootball_27: 2106163639650953599
+      RoboticFootball_28: -3325259943995407070
+      RoboticFootball_29: 6913958967024245911
+      RoboticFootball_3: -7813070803755729893
+      RoboticFootball_30: -6966561402988329127
+      RoboticFootball_31: -937839179863072623
+      RoboticFootball_32: -8429672186834594369
+      RoboticFootball_33: -7089483311444800785
+      RoboticFootball_34: 8532817503990158759
+      RoboticFootball_35: -522892158407111781
+      RoboticFootball_36: 2504371874982965468
+      RoboticFootball_37: 8786251027873984292
+      RoboticFootball_38: 8283968637441330974
+      RoboticFootball_39: 937852534360985863
+      RoboticFootball_4: -6176631305187963900
+      RoboticFootball_40: -6414860959912793341
+      RoboticFootball_41: 5507214837800848962
+      RoboticFootball_42: -2990802226488002172
+      RoboticFootball_43: 5586849902266196173
+      RoboticFootball_44: -7997118927234589592
+      RoboticFootball_45: -5349420714864578052
+      RoboticFootball_46: -4442914761408057222
+      RoboticFootball_47: 1341199278180677141
+      RoboticFootball_48: -1121217883704612506
+      RoboticFootball_49: 6509003137963269989
+      RoboticFootball_5: 6907363739772837142
+      RoboticFootball_50: -7707460080072733002
+      RoboticFootball_51: 2493046055591554102
+      RoboticFootball_52: -8678532809144446002
+      RoboticFootball_53: 8613608472852358887
+      RoboticFootball_54: -8760232679490270826
+      RoboticFootball_55: 4731378867702615269
+      RoboticFootball_56: 6445464885870410649
+      RoboticFootball_57: 1727386625990109228
+      RoboticFootball_58: -1336258741937577025
+      RoboticFootball_59: 5945909383444412469
+      RoboticFootball_6: -1615198351553545322
+      RoboticFootball_60: 1105925864180771751
+      RoboticFootball_61: 2169261789721518437
+      RoboticFootball_62: 9111592660908635038
+      RoboticFootball_7: -788785502616971993
+      RoboticFootball_8: 2418512019010724993
+      RoboticFootball_9: 360671456001355562
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

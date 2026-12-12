@@ -1,0 +1,936 @@
+fileFormatVersion: 2
+guid: c24ca3dcbf7b9d548ab09afdef703cc2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7410460754630501606
+    second: SteelBallWhite_0
+  - first:
+      213: -5830571520174723440
+    second: SteelBallWhite_1
+  - first:
+      213: -5517933332091974964
+    second: SteelBallWhite_2
+  - first:
+      213: -5458874681033993393
+    second: SteelBallWhite_3
+  - first:
+      213: -6829064984503864655
+    second: SteelBallWhite_4
+  - first:
+      213: -5287794714900768656
+    second: SteelBallWhite_5
+  - first:
+      213: 5284990940436245091
+    second: SteelBallWhite_6
+  - first:
+      213: 4290146076785158918
+    second: SteelBallWhite_7
+  - first:
+      213: -5476912360287452593
+    second: SteelBallWhite_8
+  - first:
+      213: -6685338696333640831
+    second: SteelBallWhite_9
+  - first:
+      213: 7168436076995293104
+    second: SteelBallWhite_10
+  - first:
+      213: -2873585131560820182
+    second: SteelBallWhite_11
+  - first:
+      213: -8251026469626141647
+    second: SteelBallWhite_12
+  - first:
+      213: 4608341144882023594
+    second: SteelBallWhite_13
+  - first:
+      213: 6162516274776485693
+    second: SteelBallWhite_14
+  - first:
+      213: 2810368143050775014
+    second: SteelBallWhite_15
+  - first:
+      213: 7004203288753195182
+    second: SteelBallWhite_16
+  - first:
+      213: 5811882507243122623
+    second: SteelBallWhite_17
+  - first:
+      213: -553898457536889721
+    second: SteelBallWhite_18
+  - first:
+      213: 1694911231861028295
+    second: SteelBallWhite_19
+  - first:
+      213: -2716447247418808349
+    second: SteelBallWhite_20
+  - first:
+      213: 2050352435188106197
+    second: SteelBallWhite_21
+  - first:
+      213: 8586530631427195937
+    second: SteelBallWhite_22
+  - first:
+      213: 1774817376258231188
+    second: SteelBallWhite_23
+  - first:
+      213: -5465352087655753057
+    second: SteelBallWhite_24
+  - first:
+      213: 767933890788454892
+    second: SteelBallWhite_25
+  - first:
+      213: -6839421902230756142
+    second: SteelBallWhite_26
+  - first:
+      213: -5668937850504577516
+    second: SteelBallWhite_27
+  - first:
+      213: -3573648676393547534
+    second: SteelBallWhite_28
+  - first:
+      213: -7225889447642598892
+    second: SteelBallWhite_29
+  - first:
+      213: 4619355632284047228
+    second: SteelBallWhite_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SteelBallWhite_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1023
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1b964ab431c82990800000000000000
+      internalID: -7410460754630501606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteelBallWhite_1
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 890
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09ee9761816a51fa0800000000000000
+      internalID: -5830571520174723440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteelBallWhite_2
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 152
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccace56aedc5c63b0800000000000000
+      internalID: -5517933332091974964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteelBallWhite_3
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 158
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f435893666e2e34b0800000000000000
+      internalID: -5458874681033993393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteelBallWhite_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 146
+        width: 5
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b2b69a14994a31a0800000000000000
+      internalID: -6829064984503864655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteelBallWhite_5
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 150
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 078d62509bafd96b0800000000000000
+      internalID: -5287794714900768656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteelBallWhite_6
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 147
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36a2cdd524f085940800000000000000
+      internalID: 5284990940436245091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteelBallWhite_7
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 144
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60ba05d6029a98b30800000000000000
+      internalID: 4290146076785158918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteelBallWhite_8
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 147
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f42ce1be9391ef3b0800000000000000
+      internalID: -5476912360287452593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteelBallWhite_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 131
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18b3cd940e7e833a0800000000000000
+      internalID: -6685338696333640831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteelBallWhite_10
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 138
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bf266cc1a66b7360800000000000000
+      internalID: 7168436076995293104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteelBallWhite_11
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 131
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2229793c89fe18d0800000000000000
+      internalID: -2873585131560820182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteelBallWhite_12
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 140
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 134a69544277e7d80800000000000000
+      internalID: -8251026469626141647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteelBallWhite_13
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 136
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aac8280fadd14ff30800000000000000
+      internalID: 4608341144882023594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteelBallWhite_14
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 124
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3fad98c6e7a58550800000000000000
+      internalID: 6162516274776485693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteelBallWhite_15
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 126
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e99d96afee600720800000000000000
+      internalID: 2810368143050775014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteelBallWhite_16
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 126
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea8c1c008cde33160800000000000000
+      internalID: 7004203288753195182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteelBallWhite_17
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 130
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbf68800954f7a050800000000000000
+      internalID: 5811882507243122623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteelBallWhite_18
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 127
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78c70ec99482058f0800000000000000
+      internalID: -553898457536889721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteelBallWhite_19
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 112
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c575ec09c8858710800000000000000
+      internalID: 1694911231861028295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteelBallWhite_20
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 120
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e7a38eee9d3d4ad0800000000000000
+      internalID: -2716447247418808349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteelBallWhite_21
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 111
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d38eb33da0547c10800000000000000
+      internalID: 2050352435188106197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteelBallWhite_22
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 119
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1248a3bad1c792770800000000000000
+      internalID: 8586530631427195937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteelBallWhite_23
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 114
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49b0015100b61a810800000000000000
+      internalID: 1774817376258231188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteelBallWhite_24
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 122
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9ad6d2ab3b2724b0800000000000000
+      internalID: -5465352087655753057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteelBallWhite_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 76
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce1fd631ecf38aa00800000000000000
+      internalID: 767933890788454892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteelBallWhite_26
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 102
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d46288440e7511a0800000000000000
+      internalID: -6839421902230756142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteelBallWhite_27
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 95
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41e78ee6f03e351b0800000000000000
+      internalID: -5668937850504577516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteelBallWhite_28
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 95
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f8848b7679d76ec0800000000000000
+      internalID: -3573648676393547534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteelBallWhite_29
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 85
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 412f40fe4db78bb90800000000000000
+      internalID: -7225889447642598892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteelBallWhite_30
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 73
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c779d71297f3b1040800000000000000
+      internalID: 4619355632284047228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SteelBallWhite_0: -7410460754630501606
+      SteelBallWhite_1: -5830571520174723440
+      SteelBallWhite_10: 7168436076995293104
+      SteelBallWhite_11: -2873585131560820182
+      SteelBallWhite_12: -8251026469626141647
+      SteelBallWhite_13: 4608341144882023594
+      SteelBallWhite_14: 6162516274776485693
+      SteelBallWhite_15: 2810368143050775014
+      SteelBallWhite_16: 7004203288753195182
+      SteelBallWhite_17: 5811882507243122623
+      SteelBallWhite_18: -553898457536889721
+      SteelBallWhite_19: 1694911231861028295
+      SteelBallWhite_2: -5517933332091974964
+      SteelBallWhite_20: -2716447247418808349
+      SteelBallWhite_21: 2050352435188106197
+      SteelBallWhite_22: 8586530631427195937
+      SteelBallWhite_23: 1774817376258231188
+      SteelBallWhite_24: -5465352087655753057
+      SteelBallWhite_25: 767933890788454892
+      SteelBallWhite_26: -6839421902230756142
+      SteelBallWhite_27: -5668937850504577516
+      SteelBallWhite_28: -3573648676393547534
+      SteelBallWhite_29: -7225889447642598892
+      SteelBallWhite_3: -5458874681033993393
+      SteelBallWhite_30: 4619355632284047228
+      SteelBallWhite_4: -6829064984503864655
+      SteelBallWhite_5: -5287794714900768656
+      SteelBallWhite_6: 5284990940436245091
+      SteelBallWhite_7: 4290146076785158918
+      SteelBallWhite_8: -5476912360287452593
+      SteelBallWhite_9: -6685338696333640831
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
