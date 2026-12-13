@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 8d16ae4dd735a1c4f83ab05f824a2fc4
+guid: 9ca38db125142f14b92ee671608e67b2
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -5330084979868553514
-    second: WormMIDDLE_0
+      213: 3286779232950107109
+    second: Anec_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: WormMIDDLE_0
+      name: Anec_0
       rect:
         serializedVersion: 2
-        x: 3
+        x: 0
         y: 0
-        width: 408
-        height: 409
+        width: 1280
+        height: 791
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 6de2a4863fbb706b0800000000000000
-      internalID: -5330084979868553514
+      spriteID: 5eb3f1b5c4cfc9d20800000000000000
+      internalID: 3286779232950107109
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      WormMIDDLE_0: -5330084979868553514
+      Anec_0: 3286779232950107109
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: de08a94e19770b34e9376c3104756337
+guid: bd6582672ebf1ab449292cc1e6970bb5
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 6806858711335123475
-    second: WormTAIL_0
+      213: -4782224498968812234
+    second: Cell_Red_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: WormTAIL_0
+      name: Cell_Red_0
       rect:
         serializedVersion: 2
         x: 1
-        y: 2
-        width: 586
-        height: 405
+        y: 6
+        width: 2439
+        height: 1275
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 31a37650fe1d67e50800000000000000
-      internalID: 6806858711335123475
+      spriteID: 6352bcec72022adb0800000000000000
+      internalID: -4782224498968812234
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      WormTAIL_0: 6806858711335123475
+      Cell_Red_0: -4782224498968812234
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

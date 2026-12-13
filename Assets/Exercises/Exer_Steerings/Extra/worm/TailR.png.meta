@@ -1,10 +1,16 @@
 fileFormatVersion: 2
-guid: bd6582672ebf1ab449292cc1e6970bb5
+guid: dda7216ef5287a340b4f77ca7c503afc
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -4782224498968812234
-    second: Cell_Red_0
+      213: -7186082651374251500
+    second: TailR_0
+  - first:
+      213: -3173976979032093323
+    second: TailR_1
+  - first:
+      213: 2900653003561878915
+    second: TailR_2
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -96,17 +102,30 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Cell_Red_0
+      name: TailR_0
       rect:
         serializedVersion: 2
         x: 1
-        y: 6
-        width: 2439
-        height: 1275
+        y: 1
+        width: 930
+        height: 413
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +134,52 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 6352bcec72022adb0800000000000000
-      internalID: -4782224498968812234
+      spriteID: 4129d3ee6e7e54c90800000000000000
+      internalID: -7186082651374251500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TailR_1
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 407
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57d468701c4c3f3d0800000000000000
+      internalID: -3173976979032093323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TailR_2
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 408
+        width: 14
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 385c9f5d980314820800000000000000
+      internalID: 2900653003561878915
       vertices: []
       indices: 
       edges: []
@@ -135,7 +198,9 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Cell_Red_0: -4782224498968812234
+      TailR_0: -7186082651374251500
+      TailR_1: -3173976979032093323
+      TailR_2: 2900653003561878915
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

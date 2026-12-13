@@ -134,7 +134,7 @@ GameObject:
   - component: {fileID: 203607916}
   - component: {fileID: 203607918}
   m_Layer: 0
-  m_Name: MOMMY_HEN
+  m_Name: MommyDuck
   m_TagString: REPULSIVE
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -189,7 +189,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: c4e63558ccbde0645addb4194e9fed2a, type: 3}
+  m_Sprite: {fileID: 3286779232950107109, guid: 9ca38db125142f14b92ee671608e67b2, type: 3}
   m_Color: {r: 0.9245283, g: 0.66878027, b: 0.42301533, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -209,7 +209,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 26.20566, y: 34.2097, z: 0}
-  m_LocalScale: {x: 2, y: 2.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 927910494}
@@ -274,6 +274,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!114 &203607918
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -350,6 +351,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!1 &229609607
 GameObject:
   m_ObjectHideFlags: 0
@@ -618,6 +620,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!1 &352276685
 GameObject:
   m_ObjectHideFlags: 0
@@ -1036,7 +1039,7 @@ GameObject:
   - component: {fileID: 927910494}
   - component: {fileID: 927910493}
   m_Layer: 0
-  m_Name: TheBrood
+  m_Name: THE_BROOD
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2185,7 +2188,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_text: "Use slider to change Repulsion Threshold and \nWeight of Separation (1:
-    equal w. 2: double w:) \nRight click teleports Mommy Hen\nEnable gizmos to visualize
+    equal w. 2: double w:) \nRight click teleports Mommy Duck\nEnable gizmos to visualize
     repulsion threshold"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -3703,6 +3706,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!114 &2089994346
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3766,6 +3770,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!114 &7865684910773537193
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3845,7 +3850,7 @@ GameObject:
   - component: {fileID: 2089994347}
   - component: {fileID: 2089994346}
   m_Layer: 0
-  m_Name: chick4
+  m_Name: duckling_4
   m_TagString: REPULSIVE
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3861,7 +3866,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 13.5, y: 18.2, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.5, y: 0.5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 927910494}
@@ -3915,7 +3920,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: c4e63558ccbde0645addb4194e9fed2a, type: 3}
+  m_Sprite: {fileID: -472001484177313331, guid: 57516fec95414dd4ebd361dde016c459, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -3940,7 +3945,7 @@ GameObject:
   - component: {fileID: 2082027309}
   - component: {fileID: 2082027308}
   m_Layer: 0
-  m_Name: chick3
+  m_Name: duckling_3
   m_TagString: REPULSIVE
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3956,7 +3961,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 21.2, y: 4.7, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.5, y: 0.5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 927910494}
@@ -4010,7 +4015,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: c4e63558ccbde0645addb4194e9fed2a, type: 3}
+  m_Sprite: {fileID: -472001484177313331, guid: 57516fec95414dd4ebd361dde016c459, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -4030,7 +4035,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: -2.6, y: 32.5, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.5, y: 0.5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 927910494}
@@ -4084,7 +4089,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: c4e63558ccbde0645addb4194e9fed2a, type: 3}
+  m_Sprite: {fileID: -472001484177313331, guid: 57516fec95414dd4ebd361dde016c459, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -4109,7 +4114,7 @@ GameObject:
   - component: {fileID: 210339742}
   - component: {fileID: 210339741}
   m_Layer: 0
-  m_Name: chick1
+  m_Name: duckling_1
   m_TagString: REPULSIVE
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4125,7 +4130,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: -3, y: 2.3, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.5, y: 0.5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 927910494}
@@ -4179,7 +4184,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: c4e63558ccbde0645addb4194e9fed2a, type: 3}
+  m_Sprite: {fileID: -472001484177313331, guid: 57516fec95414dd4ebd361dde016c459, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -4204,7 +4209,7 @@ GameObject:
   - component: {fileID: 312544556}
   - component: {fileID: 312544555}
   m_Layer: 0
-  m_Name: chick2
+  m_Name: duckling_2
   m_TagString: REPULSIVE
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
