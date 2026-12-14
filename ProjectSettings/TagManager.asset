@@ -39,6 +39,7 @@ TagManager:
   - TRAPPED_MOUSE
   - COHESIVE
   - CABBAGE
+  - BUG
   layers:
   - Default
   - TransparentFX

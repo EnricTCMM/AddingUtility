@@ -19,9 +19,9 @@ public class ACTION_FindInstanceWithinRadius : Action
 
     public override Status OnTick ()
     {
+        
         GameObject instance = SensingUtils.FindInstanceWithinRadius(gameObject, 
-                                                                    blackboard.Get<string>(keyTag), 
-                                                                    blackboard.Get<float>(keyRadius));
+                                                                    blackboard.Get<string>(keyTag), blackboard.Get<float>(keyRadius));
         if (instance != null)
         {
             blackboard.Put(keyoutInstanceFound, instance);
