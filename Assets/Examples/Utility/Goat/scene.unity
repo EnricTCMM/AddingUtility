@@ -468,7 +468,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -4802990570011083647, guid: 17634793f4676954f97e7d7cf065b2a2, type: 3}
+  m_Sprite: {fileID: -7108917627470470950, guid: 7d9eed29c7d24344a889ab75e0cbe2ed, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -488,7 +488,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 23.98507, y: 13.967022, z: 0}
-  m_LocalScale: {x: 2, y: 2, z: 1}
+  m_LocalScale: {x: 2, y: 1.5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 709076664}
@@ -661,9 +661,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -673,6 +673,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!114 &256909070
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6623,7 +6624,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -458185587419916677, guid: 314b7dc51ce9c9d4a92580c9c7a7ec74, type: 3}
+  m_Sprite: {fileID: -3415645664408965115, guid: d711077dd16ba444689f40893969406a, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -6643,7 +6644,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 147.67847, y: -83.72722, z: 0}
-  m_LocalScale: {x: 3, y: 3, z: 1}
+  m_LocalScale: {x: 2.5, y: 2.5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -6736,6 +6737,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!1 &1069565889
 GameObject:
   m_ObjectHideFlags: 0

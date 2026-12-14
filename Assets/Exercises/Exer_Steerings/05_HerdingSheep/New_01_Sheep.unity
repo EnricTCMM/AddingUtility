@@ -149,7 +149,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 166.2, y: 60.2, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -169,7 +169,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &971824
 MonoBehaviour:
@@ -189,7 +189,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -212,9 +212,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -224,6 +224,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &971826
 SpriteRenderer:
   serializedVersion: 2
@@ -273,7 +274,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -313,7 +314,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 132.3, y: 69.4, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -333,7 +334,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &84660552
 MonoBehaviour:
@@ -353,7 +354,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -376,9 +377,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -388,6 +389,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &84660554
 SpriteRenderer:
   serializedVersion: 2
@@ -437,7 +439,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -477,7 +479,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 131, y: 62.4, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -497,7 +499,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &92735936
 MonoBehaviour:
@@ -517,7 +519,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -540,9 +542,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -552,6 +554,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &92735938
 SpriteRenderer:
   serializedVersion: 2
@@ -601,7 +604,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -641,7 +644,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 121.1, y: 54.5, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -661,7 +664,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &99085941
 MonoBehaviour:
@@ -681,7 +684,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -704,9 +707,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -716,6 +719,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &99085943
 SpriteRenderer:
   serializedVersion: 2
@@ -765,7 +769,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -805,7 +809,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 120.3, y: 69.7, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -825,7 +829,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &175026877
 MonoBehaviour:
@@ -845,7 +849,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -868,9 +872,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -880,6 +884,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &175026879
 SpriteRenderer:
   serializedVersion: 2
@@ -929,7 +934,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -1106,7 +1111,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 150.8, y: 46.1, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -1126,7 +1131,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &182497626
 MonoBehaviour:
@@ -1146,7 +1151,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -1169,9 +1174,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -1181,6 +1186,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &182497628
 SpriteRenderer:
   serializedVersion: 2
@@ -1230,7 +1236,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -1270,7 +1276,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 165.5, y: 80, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -1290,7 +1296,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &182648143
 MonoBehaviour:
@@ -1310,7 +1316,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -1333,9 +1339,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -1345,6 +1351,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &182648145
 SpriteRenderer:
   serializedVersion: 2
@@ -1394,7 +1401,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -1434,7 +1441,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 146.5, y: 86.1, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -1454,7 +1461,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &220433458
 MonoBehaviour:
@@ -1474,7 +1481,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -1497,9 +1504,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -1509,6 +1516,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &220433460
 SpriteRenderer:
   serializedVersion: 2
@@ -1558,7 +1566,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -1598,7 +1606,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 150.8, y: 46.1, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -1618,7 +1626,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &258711200
 MonoBehaviour:
@@ -1638,7 +1646,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -1661,9 +1669,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -1673,6 +1681,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &258711202
 SpriteRenderer:
   serializedVersion: 2
@@ -1722,7 +1731,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -1762,7 +1771,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 160.3, y: 69.9, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -1782,7 +1791,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &274143428
 MonoBehaviour:
@@ -1802,7 +1811,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -1825,9 +1834,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -1837,6 +1846,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &274143430
 SpriteRenderer:
   serializedVersion: 2
@@ -1886,7 +1896,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -1926,7 +1936,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 160.3, y: 69.9, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -1946,7 +1956,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &324705216
 MonoBehaviour:
@@ -1966,7 +1976,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -1989,9 +1999,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -2001,6 +2011,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &324705218
 SpriteRenderer:
   serializedVersion: 2
@@ -2050,7 +2061,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -2090,7 +2101,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 129.7, y: 48.2, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -2110,7 +2121,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &469920921
 MonoBehaviour:
@@ -2130,7 +2141,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -2153,9 +2164,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -2165,6 +2176,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &469920923
 SpriteRenderer:
   serializedVersion: 2
@@ -2214,7 +2226,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -2254,7 +2266,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 157.3, y: 53.9, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -2274,7 +2286,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &503160366
 MonoBehaviour:
@@ -2294,7 +2306,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -2317,9 +2329,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -2329,6 +2341,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &503160368
 SpriteRenderer:
   serializedVersion: 2
@@ -2378,7 +2391,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -2418,7 +2431,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 120.3, y: 69.7, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -2438,7 +2451,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &506359784
 MonoBehaviour:
@@ -2458,7 +2471,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -2481,9 +2494,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -2493,6 +2506,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &506359786
 SpriteRenderer:
   serializedVersion: 2
@@ -2542,7 +2556,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -2582,7 +2596,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 144.6, y: 64.2, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -2602,7 +2616,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &513799962
 MonoBehaviour:
@@ -2622,7 +2636,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -2645,9 +2659,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -2657,6 +2671,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &513799964
 SpriteRenderer:
   serializedVersion: 2
@@ -2706,7 +2721,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -2746,7 +2761,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 148.8, y: 75.4, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -2766,7 +2781,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &537607206
 MonoBehaviour:
@@ -2786,7 +2801,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -2809,9 +2824,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -2821,6 +2836,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &537607208
 SpriteRenderer:
   serializedVersion: 2
@@ -2870,7 +2886,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -2910,7 +2926,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 148.8, y: 75.4, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -2930,7 +2946,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &540221077
 MonoBehaviour:
@@ -2950,7 +2966,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -2973,9 +2989,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -2985,6 +3001,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &540221079
 SpriteRenderer:
   serializedVersion: 2
@@ -3034,7 +3051,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -3074,7 +3091,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 132.3, y: 69.4, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -3094,7 +3111,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &604017004
 MonoBehaviour:
@@ -3114,7 +3131,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -3137,9 +3154,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -3149,6 +3166,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &604017006
 SpriteRenderer:
   serializedVersion: 2
@@ -3198,7 +3216,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -3238,7 +3256,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 129.7, y: 48.2, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -3258,7 +3276,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &668390222
 MonoBehaviour:
@@ -3278,7 +3296,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -3301,9 +3319,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -3313,6 +3331,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &668390224
 SpriteRenderer:
   serializedVersion: 2
@@ -3362,7 +3381,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -3481,7 +3500,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 132.3, y: 69.4, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -3501,7 +3520,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &709863556
 MonoBehaviour:
@@ -3521,7 +3540,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -3544,9 +3563,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -3556,6 +3575,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &709863558
 SpriteRenderer:
   serializedVersion: 2
@@ -3605,7 +3625,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -3741,7 +3761,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 141.7, y: 54, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -3761,7 +3781,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &740172306
 MonoBehaviour:
@@ -3781,7 +3801,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -3804,9 +3824,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -3816,6 +3836,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &740172308
 SpriteRenderer:
   serializedVersion: 2
@@ -3865,7 +3886,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -3905,7 +3926,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 150.8, y: 46.1, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -3925,7 +3946,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &740445491
 MonoBehaviour:
@@ -3945,7 +3966,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -3968,9 +3989,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -3980,6 +4001,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &740445493
 SpriteRenderer:
   serializedVersion: 2
@@ -4029,7 +4051,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -4069,7 +4091,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 148.8, y: 75.4, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -4089,7 +4111,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &757080474
 MonoBehaviour:
@@ -4109,7 +4131,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -4132,9 +4154,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -4144,6 +4166,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &757080476
 SpriteRenderer:
   serializedVersion: 2
@@ -4193,7 +4216,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -4233,7 +4256,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 141.7, y: 54, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -4253,7 +4276,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &873067233
 MonoBehaviour:
@@ -4273,7 +4296,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -4296,9 +4319,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -4308,6 +4331,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &873067235
 SpriteRenderer:
   serializedVersion: 2
@@ -4357,7 +4381,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -4397,7 +4421,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 141.7, y: 54, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -4417,7 +4441,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &875354683
 MonoBehaviour:
@@ -4437,7 +4461,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -4460,9 +4484,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -4472,6 +4496,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &875354685
 SpriteRenderer:
   serializedVersion: 2
@@ -4521,7 +4546,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -4561,7 +4586,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 132.7, y: 80.9, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -4581,7 +4606,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &895276186
 MonoBehaviour:
@@ -4601,7 +4626,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -4624,9 +4649,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -4636,6 +4661,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &895276188
 SpriteRenderer:
   serializedVersion: 2
@@ -4685,7 +4711,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -4725,7 +4751,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 120.3, y: 69.7, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -4745,7 +4771,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &911597558
 MonoBehaviour:
@@ -4765,7 +4791,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -4788,9 +4814,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -4800,6 +4826,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &911597560
 SpriteRenderer:
   serializedVersion: 2
@@ -4849,7 +4876,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -4889,7 +4916,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 121.1, y: 54.5, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -4909,7 +4936,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &999454774
 MonoBehaviour:
@@ -4929,7 +4956,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -4952,9 +4979,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -4964,6 +4991,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &999454776
 SpriteRenderer:
   serializedVersion: 2
@@ -5013,7 +5041,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -5053,7 +5081,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 165.5, y: 80, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -5073,7 +5101,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &1003591686
 MonoBehaviour:
@@ -5093,7 +5121,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -5116,9 +5144,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -5128,6 +5156,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &1003591688
 SpriteRenderer:
   serializedVersion: 2
@@ -5177,7 +5206,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -5217,7 +5246,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 165.5, y: 80, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -5237,7 +5266,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &1022524535
 MonoBehaviour:
@@ -5257,7 +5286,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -5280,9 +5309,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -5292,6 +5321,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &1022524537
 SpriteRenderer:
   serializedVersion: 2
@@ -5341,7 +5371,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -5381,7 +5411,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 172.5, y: 70.1, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -5401,7 +5431,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &1036287382
 MonoBehaviour:
@@ -5421,7 +5451,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -5444,9 +5474,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -5456,6 +5486,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &1036287384
 SpriteRenderer:
   serializedVersion: 2
@@ -5505,7 +5536,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -5545,7 +5576,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 172.5, y: 70.1, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -5565,7 +5596,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &1047855160
 MonoBehaviour:
@@ -5585,7 +5616,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -5608,9 +5639,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -5620,6 +5651,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &1047855162
 SpriteRenderer:
   serializedVersion: 2
@@ -5669,7 +5701,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -5709,7 +5741,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 165.5, y: 80, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -5729,7 +5761,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &1058910413
 MonoBehaviour:
@@ -5749,7 +5781,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -5772,9 +5804,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -5784,6 +5816,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &1058910415
 SpriteRenderer:
   serializedVersion: 2
@@ -5833,7 +5866,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -5873,7 +5906,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 132.7, y: 80.9, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -5927,7 +5960,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -5955,7 +5988,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -5978,9 +6011,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -5990,6 +6023,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!114 &1078992707
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6005,7 +6039,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!1 &1092758665
 GameObject:
@@ -6037,7 +6071,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 131, y: 62.4, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -6057,7 +6091,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &1092758668
 MonoBehaviour:
@@ -6077,7 +6111,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -6100,9 +6134,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -6112,6 +6146,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &1092758670
 SpriteRenderer:
   serializedVersion: 2
@@ -6161,7 +6196,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -6201,7 +6236,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 160.3, y: 69.9, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -6221,7 +6256,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &1106603767
 MonoBehaviour:
@@ -6241,7 +6276,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -6264,9 +6299,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -6276,6 +6311,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &1106603769
 SpriteRenderer:
   serializedVersion: 2
@@ -6325,7 +6361,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -6365,7 +6401,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 165.5, y: 80, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -6385,7 +6421,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &1209135754
 MonoBehaviour:
@@ -6405,7 +6441,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -6428,9 +6464,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -6440,6 +6476,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &1209135756
 SpriteRenderer:
   serializedVersion: 2
@@ -6489,7 +6526,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -6529,7 +6566,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 166.2, y: 60.2, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -6549,7 +6586,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &1219328251
 MonoBehaviour:
@@ -6569,7 +6606,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -6592,9 +6629,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -6604,6 +6641,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &1219328253
 SpriteRenderer:
   serializedVersion: 2
@@ -6653,7 +6691,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -6693,7 +6731,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 132.7, y: 80.9, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -6713,7 +6751,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &1280252990
 MonoBehaviour:
@@ -6733,7 +6771,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -6756,9 +6794,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -6768,6 +6806,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &1280252992
 SpriteRenderer:
   serializedVersion: 2
@@ -6817,7 +6856,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -6857,7 +6896,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 144.6, y: 64.2, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -6877,7 +6916,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &1309267500
 MonoBehaviour:
@@ -6897,7 +6936,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -6920,9 +6959,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -6932,6 +6971,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &1309267502
 SpriteRenderer:
   serializedVersion: 2
@@ -6981,7 +7021,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -7021,7 +7061,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 157.3, y: 53.9, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -7041,7 +7081,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &1380429577
 MonoBehaviour:
@@ -7061,7 +7101,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -7084,9 +7124,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -7096,6 +7136,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &1380429579
 SpriteRenderer:
   serializedVersion: 2
@@ -7145,7 +7186,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -7185,7 +7226,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 166.2, y: 60.2, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -7205,7 +7246,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &1429796753
 MonoBehaviour:
@@ -7225,7 +7266,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -7248,9 +7289,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -7260,6 +7301,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &1429796755
 SpriteRenderer:
   serializedVersion: 2
@@ -7309,7 +7351,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -7349,7 +7391,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 157.3, y: 53.9, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -7369,7 +7411,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &1444658334
 MonoBehaviour:
@@ -7389,7 +7431,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -7412,9 +7454,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -7424,6 +7466,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &1444658336
 SpriteRenderer:
   serializedVersion: 2
@@ -7473,7 +7516,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -7513,7 +7556,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 129.7, y: 48.2, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -7533,7 +7576,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &1445666143
 MonoBehaviour:
@@ -7553,7 +7596,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -7576,9 +7619,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -7588,6 +7631,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &1445666145
 SpriteRenderer:
   serializedVersion: 2
@@ -7637,7 +7681,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -7677,7 +7721,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 146.5, y: 86.1, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -7697,7 +7741,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &1447344626
 MonoBehaviour:
@@ -7717,7 +7761,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -7740,9 +7784,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -7752,6 +7796,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &1447344628
 SpriteRenderer:
   serializedVersion: 2
@@ -7801,7 +7846,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -7867,7 +7912,7 @@ MonoBehaviour:
   maxSpeed: 20
   maxTorque: 360
   maxAngularSpeed: 90
-  rotationalPolicy: 0
+  rotationalPolicy: 2
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -7877,6 +7922,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &1543964297
 SpriteRenderer:
   serializedVersion: 2
@@ -7926,8 +7972,8 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -9095717837082945937, guid: 207ee8102dd4143d288186ef0be518ee, type: 3}
-  m_Color: {r: 0.5943396, g: 0.058873262, b: 0.058873262, a: 1}
+  m_Sprite: {fileID: -733818274425997525, guid: 7cc7ad4a88ce35f4f83b6ee31299f271, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -7946,7 +7992,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 11.4, y: 34, z: 0}
-  m_LocalScale: {x: 5, y: 5, z: 1}
+  m_LocalScale: {x: 4, y: 4, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -8091,7 +8137,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 131, y: 62.4, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -8111,7 +8157,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &1628008987
 MonoBehaviour:
@@ -8131,7 +8177,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -8154,9 +8200,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -8166,6 +8212,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &1628008989
 SpriteRenderer:
   serializedVersion: 2
@@ -8215,7 +8262,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -8255,7 +8302,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 146.5, y: 86.1, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -8275,7 +8322,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &1741413615
 MonoBehaviour:
@@ -8295,7 +8342,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -8318,9 +8365,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -8330,6 +8377,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &1741413617
 SpriteRenderer:
   serializedVersion: 2
@@ -8379,7 +8427,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -8419,7 +8467,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 121.1, y: 54.5, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -8439,7 +8487,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &1792765066
 MonoBehaviour:
@@ -8459,7 +8507,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -8482,9 +8530,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -8494,6 +8542,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &1792765068
 SpriteRenderer:
   serializedVersion: 2
@@ -8543,7 +8592,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -8583,7 +8632,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 144.6, y: 64.2, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -8603,7 +8652,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &1876139238
 MonoBehaviour:
@@ -8623,7 +8672,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -8646,9 +8695,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -8658,6 +8707,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &1876139240
 SpriteRenderer:
   serializedVersion: 2
@@ -8707,7 +8757,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -8747,7 +8797,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 172.5, y: 70.1, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -8767,7 +8817,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &2047223145
 MonoBehaviour:
@@ -8787,7 +8837,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -8810,9 +8860,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -8822,6 +8872,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &2047223147
 SpriteRenderer:
   serializedVersion: 2
@@ -8871,7 +8922,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -8933,7 +8984,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Come over here '
+  m_text: Shepherd, come over here please
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -8999,7 +9050,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: -11.187412, y: 0, z: 0, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -9073,7 +9124,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 2, y: 11.4}
+  m_AnchoredPosition: {x: -179, y: -114.5}
   m_SizeDelta: {x: 20, y: 5}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &2065984354
@@ -9106,7 +9157,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 165.5, y: 80, z: 0}
-  m_LocalScale: {x: 1, y: 0.5, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 715193501}
@@ -9126,7 +9177,7 @@ MonoBehaviour:
   blendingWeight: 1
   arbitrationPriority: 0
   target: {fileID: 1543964294}
-  maxFleeDistance: 25
+  maxFleeDistance: 40
   signalErrorIfNoTarget: 1
 --- !u!114 &2065984357
 MonoBehaviour:
@@ -9146,7 +9197,7 @@ MonoBehaviour:
   applyVision: 1
   coneOfVisionAngle: 150
   separationWeight: 0.6
-  separationThreshold: 20
+  separationThreshold: 30
   cohesionWeight: 0.2
   cohesionThreshold: 50
   alignmentWeight: 0.2
@@ -9169,9 +9220,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MotorBehaviours.MotorManager
   maxForce: 40
   maxSpeed: 10
-  maxTorque: 360
-  maxAngularSpeed: 90
-  rotationalPolicy: 2
+  maxTorque: 720
+  maxAngularSpeed: 180
+  rotationalPolicy: 1
   rotationalPolicyTarget: {fileID: 0}
   policyToleranceRadius: 2
   policySlowdownRadius: 30
@@ -9181,6 +9232,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!212 &2065984359
 SpriteRenderer:
   serializedVersion: 2
@@ -9230,7 +9282,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: b8750c4952fc36c45a5f04c88f5f15ac, type: 3}
+  m_Sprite: {fileID: -6230206303539798283, guid: 3cc1ecd446378ed4a86b1a0032056026, type: 3}
   m_Color: {r: 0.735849, g: 0.73237807, b: 0.73237807, a: 1}
   m_FlipX: 0
   m_FlipY: 0
