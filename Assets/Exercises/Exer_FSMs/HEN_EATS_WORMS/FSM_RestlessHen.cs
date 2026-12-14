@@ -11,7 +11,7 @@ public class FSM_RestlessHen : FiniteStateMachine
 
     private HEN_Blackboard blackboard;
     private MotorManager motorManager;
-    private SB_Wander wanderAround;
+    private MB_Wander wanderAround;
     private float normalWeight;
     private Color normalColor;
 
@@ -23,7 +23,7 @@ public class FSM_RestlessHen : FiniteStateMachine
 
         blackboard = GetComponent<HEN_Blackboard>();   
         motorManager = GetComponent<MotorManager>();
-        wanderAround =  GetComponent<SB_Wander>();
+        wanderAround =  GetComponent<MB_Wander>();
         wanderAround.attractor = blackboard.attractor;
         
         base.OnEnter(); // do not remove

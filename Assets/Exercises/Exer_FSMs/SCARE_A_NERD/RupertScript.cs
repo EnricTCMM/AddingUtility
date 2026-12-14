@@ -6,8 +6,8 @@ using MotorBehaviours;
 public class RupertScript : MonoBehaviour
 {
     private GameObject destination;
-    private SB_Evade evade;
-    private SB_Seek seek;
+    private MB_Evade evade;
+    private MB_Seek seek;
     private bool evading = false;
     private GameObject ghost;
 
@@ -15,8 +15,8 @@ public class RupertScript : MonoBehaviour
     {
         GameObject[] targets = GameObject.FindGameObjectsWithTag("TARGETLOC");
         destination = targets[(new System.Random()).Next(targets.Length)];
-        seek = GetComponent<SB_Seek>();
-        evade = GetComponent<SB_Evade>();
+        seek = GetComponent<MB_Seek>();
+        evade = GetComponent<MB_Evade>();
         GetComponent<MotorManager>().maxSpeed += GetComponent<MotorManager>().maxSpeed * Random.Range(0.2f, 0.8f);
         seek.target = destination;
         seek.enabled = true;

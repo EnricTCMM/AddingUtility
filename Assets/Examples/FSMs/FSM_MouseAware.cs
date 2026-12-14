@@ -8,7 +8,7 @@ public class FSM_MouseAware : FiniteStateMachine
     /* Declare here, as attributes, all the variables that need to be shared among
      * states and transitions and/or set in OnEnter or used in OnExit 
      * For instance: steering behaviours, blackboard, ...*/
-    private SB_Flee flee;
+    private MB_Flee flee;
     private MOUSE_Blackboard blackboard;
     private MotorManager motorManager;
     private GameObject peril;
@@ -21,7 +21,7 @@ public class FSM_MouseAware : FiniteStateMachine
          * It's equivalent to the on enter actionName of any state 
          * Usually this code includes .GetComponent<...> invocations */
 
-        flee = GetComponent<SB_Flee>();
+        flee = GetComponent<MB_Flee>();
         blackboard = GetComponent<MOUSE_Blackboard>();
         motorManager = GetComponent<MotorManager>();
 

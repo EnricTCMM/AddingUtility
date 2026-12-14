@@ -10,8 +10,8 @@ public class FSM_BatcatChase : FiniteStateMachine
      * For instance: steering behaviours, blackboard, ...*/
 
     private GameObject mouse, otherMouse;
-    private SB_Pursue pursue;
-    private SB_Arrive arrive;
+    private MB_Pursue pursue;
+    private MB_Arrive arrive;
     private BATCAT_Blackboard blackboard;
     private float pursuingTime;
     private float restingTime;
@@ -22,8 +22,8 @@ public class FSM_BatcatChase : FiniteStateMachine
          * It's equivalent to the on enter actionName of any state 
          * Usually this code includes .GetComponent<...> invocations */
 
-        pursue = GetComponent<SB_Pursue>();
-        arrive = GetComponent<SB_Arrive>();
+        pursue = GetComponent<MB_Pursue>();
+        arrive = GetComponent<MB_Arrive>();
         blackboard = GetComponent<BATCAT_Blackboard>();
         pursuingTime = 0;
 

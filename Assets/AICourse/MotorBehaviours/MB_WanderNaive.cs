@@ -1,8 +1,8 @@
-﻿using UnityEngine;
+using UnityEngine;
 
 namespace MotorBehaviours
 {
-    public class SB_WanderNaive : LinearMotorBehaviour
+    public class MB_WanderNaive : LinearMotorBehaviour
     {
         [Header("Naive Wander Settings")]
         [Tooltip("How much the agent can randomly turn per frame (in degrees)")]
@@ -18,7 +18,7 @@ namespace MotorBehaviours
             me.transform.eulerAngles = currentRotation;
 
             // delegate
-            return SB_GoWhereYouLook.GetDesiredVelocity(me, 0); // 0 is a dummy parameter. See SB_GoWhereYouLook 
+            return MB_GoWhereYouLook.GetDesiredVelocity(me, 0); // 0 is a dummy parameter. See SB_GoWhereYouLook 
         }
     }
 }

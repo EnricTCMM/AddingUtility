@@ -1,9 +1,9 @@
-﻿using AICourse.Utilities;
+using AICourse.Utilities;
 using UnityEngine;
 
 namespace MotorBehaviours
 {
-    public class SB_ObstacleAvoidance : LinearMotorBehaviour
+    public class MB_ObstacleAvoidance : LinearMotorBehaviour
     {
         [Header("Whisker Settings")]
         public float lookAheadLength = 3f;

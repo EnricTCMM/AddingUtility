@@ -5,7 +5,6 @@ public class BugBusterBLACKBOARD : DynamicBlackboard
     [Header("Battery")]
     [Range(0f, 100f)]
     public float battery = 100f;
-
     [Min(0f)]
     public float batteryDrainRate = 1f;
 
@@ -26,6 +25,10 @@ public class BugBusterBLACKBOARD : DynamicBlackboard
 
     [Header("Laser configuration")] 
     public float laserDuration = 0.5f;
+    
+    [Header("Recharge parameters")]
+    public GameObject rechargingStation;
+    public float rechargeRate = 10f;
     
     [Header("Arrive parameters")]
     public float arrivalTolerance = 2f;
@@ -71,5 +74,10 @@ public class BugBusterBLACKBOARD : DynamicBlackboard
         }
 
         pestLevel = count;
+    }
+
+    public void RechargeBattery()
+    {
+        battery = Mathf.Min(100f, battery + rechargeRate * Time.deltaTime);
     }
 }

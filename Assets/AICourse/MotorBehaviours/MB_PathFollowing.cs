@@ -1,9 +1,9 @@
-﻿using System.Collections.Generic;
+using System.Collections.Generic;
 using UnityEngine;
 
 namespace MotorBehaviours
 {
-    public class SB_PathFollowing : LinearMotorBehaviour
+    public class MB_PathFollowing : LinearMotorBehaviour
     {
         [Header("Path Settings")]
         public float wayPointReachedRadius = 3f;
@@ -69,13 +69,13 @@ namespace MotorBehaviours
             if (currentWaypointIndex == waypoints.Count - 1)
             {
                 // Note: Assuming SB_Arrive is adapted to the new MotorManager.
-                return SB_Arrive.GetDesiredVelocity(me, currentTargetPos, arriveRadius, slowDownRadius);
+                return MB_Arrive.GetDesiredVelocity(me, currentTargetPos, arriveRadius, slowDownRadius);
             }
             else
             {
                 // For intermediate waypoints, use pure Seek to maintain inertia 
                 // and cross them quickly without braking.
-                return SB_Seek.GetDesiredVelocity(me, currentTargetPos);
+                return MB_Seek.GetDesiredVelocity(me, currentTargetPos);
             }
         }
     }

@@ -9,7 +9,7 @@ public class FSM_DriveAway : FiniteStateMachine
      * states and transitions and/or set in OnEnter or used in OnExit 
      * For instance: steering behaviours, blackboard, ...*/
 
-    private SB_Seek seek;
+    private MB_Seek seek;
     private HEN_Blackboard blackboard;
     private AudioSource audioSource;
     private MotorManager motorManager;
@@ -21,7 +21,7 @@ public class FSM_DriveAway : FiniteStateMachine
          * It's equivalent to the on enter action of any state 
          * Usually this code includes .GetComponent<...> invocations */
 
-        seek = GetComponent<SB_Seek>();
+        seek = GetComponent<MB_Seek>();
         motorManager = GetComponent<MotorManager>();
         blackboard = GetComponent<HEN_Blackboard>();
         audioSource = GetComponent<AudioSource>();

@@ -10,8 +10,8 @@ public class FSM_SearchWorms : FiniteStateMachine
      * For instance: steering behaviours, blackboard, ...*/
 
     private HEN_Blackboard blackboard;
-    private SB_Wander wanderAround;
-    private SB_Arrive arrive;
+    private MB_Wander wanderAround;
+    private MB_Arrive arrive;
     private AudioSource audioSource;
     private GameObject theWorm;
     private float elapsedTime;
@@ -24,8 +24,8 @@ public class FSM_SearchWorms : FiniteStateMachine
 
         /* COMPLETE */
         blackboard = GetComponent<HEN_Blackboard>();
-        wanderAround = GetComponent<SB_Wander>();
-        arrive = GetComponent<SB_Arrive>();
+        wanderAround = GetComponent<MB_Wander>();
+        arrive = GetComponent<MB_Arrive>();
         audioSource = GetComponent<AudioSource>();
 
         base.OnEnter(); // do not remove

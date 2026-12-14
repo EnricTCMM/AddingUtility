@@ -13,8 +13,8 @@ public class FSM_BatcatFeed : FiniteStateMachine
 
     private GameObject trashcan; // the trashcan being approached or rummaged
     private GameObject sardine; // the sardine being transported or eaten
-    private SB_Wander wanderAround; // steering
-    private SB_Arrive arrive; // steering
+    private MB_Wander wanderAround; // steering
+    private MB_Arrive arrive; // steering
     private float elapsedTime; // time elapsed in EATING or RUMMAGING states
 
 
@@ -24,8 +24,8 @@ public class FSM_BatcatFeed : FiniteStateMachine
         blackboard = GetComponent<BATCAT_Blackboard>();
 
         // get the motor behaviours (they should be off -disabled-)
-        wanderAround = GetComponent<SB_Wander>();
-        arrive = GetComponent<SB_Arrive>();
+        wanderAround = GetComponent<MB_Wander>();
+        arrive = GetComponent<MB_Arrive>();
         
         base.OnEnter();
     }

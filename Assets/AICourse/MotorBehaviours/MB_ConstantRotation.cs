@@ -3,7 +3,7 @@ using UnityEngine;
 namespace MotorBehaviours
 {
 
-    public class SB_ConstantRotation : AngularMotorBehaviour
+    public class MB_ConstantRotation : AngularMotorBehaviour
     {
 
         [Header("Angular Settings")]

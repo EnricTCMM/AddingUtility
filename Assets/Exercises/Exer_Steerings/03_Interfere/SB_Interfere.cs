@@ -159,7 +159,7 @@ namespace MotorBehaviours
                 targetDirection * interferenceDistance;
 
             // Explicit delegation to Arrive.
-            return SB_Arrive.GetDesiredVelocity(
+            return MB_Arrive.GetDesiredVelocity(
                 me,
                 interferencePosition,
                 toleranceRadius,

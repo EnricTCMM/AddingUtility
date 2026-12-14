@@ -118,7 +118,7 @@ namespace MotorBehaviours
                 directionFromTarget * desiredDistance;
 
             // Explicit delegation to Arrive.
-            return SB_Arrive.GetDesiredVelocity(
+            return MB_Arrive.GetDesiredVelocity(
                 me,
                 desiredPosition,
                 toleranceRadius,

@@ -1,9 +1,9 @@
-﻿using UnityEngine;
+using UnityEngine;
 using Pathfinding;
 using MotorBehaviours; // Required to access the generic SB_PathFollowing
 
 [RequireComponent(typeof(Seeker))]
-[RequireComponent(typeof(SB_PathFollowing))]
+[RequireComponent(typeof(MB_PathFollowing))]
 public class AstarPathFeeder : MonoBehaviour 
 {
     [Header("Target Settings")]
@@ -11,13 +11,13 @@ public class AstarPathFeeder : MonoBehaviour
     public float repathTime = 1f; 
 
     private Seeker seeker;
-    private SB_PathFollowing pathFollowingSteering;
+    private MB_PathFollowing pathFollowingSteering;
     private float elapsedTime = 0f;
 
     void Start() 
     {
         seeker = GetComponent<Seeker>();
-        pathFollowingSteering = GetComponent<SB_PathFollowing>();
+        pathFollowingSteering = GetComponent<MB_PathFollowing>();
         
         if (seeker == null || pathFollowingSteering == null)
         {

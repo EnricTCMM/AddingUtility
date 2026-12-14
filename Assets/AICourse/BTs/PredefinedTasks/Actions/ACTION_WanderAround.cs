@@ -1,4 +1,4 @@
-﻿using UnityEngine;
+using UnityEngine;
 using BTs;
 using MotorBehaviours;
 
@@ -13,12 +13,12 @@ public class ACTION_WanderAround : Action
         this.keyAttractionWeight = keyAttractionWeight;
     }
     
-    private SB_Wander wander; 
+    private MB_Wander wander; 
 
     public override void OnInitialize()
     {
         // get the steering and initialize its parameters
-        wander = GetComponent<SB_Wander>();
+        wander = GetComponent<MB_Wander>();
         
         // we should consider a fail fast approach here, if the component is not found
         

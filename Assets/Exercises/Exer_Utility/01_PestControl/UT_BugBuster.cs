@@ -1,6 +1,7 @@
 using UnityEngine;
 using Utility;
 using BTs;
+using MotorBehaviours;
 
 [CreateAssetMenu(fileName = "UT_BugBuster", menuName = "Utility/UT_BugBuster", order = 1)]
 public class UT_BugBuster : UtilityActionSet
@@ -18,6 +19,8 @@ public class UT_BugBuster : UtilityActionSet
         
         Action exterminate = new BT_Exterminate();
         exterminate.Name = "Exterminate";
+        Action recharge = new BT_Recharge();
+        recharge.Name = "Recharge";
     
         // ==========================================
         // 2. CONSIDERATIONS & SCORERS
@@ -35,8 +38,11 @@ public class UT_BugBuster : UtilityActionSet
             
         */
         
+        // --- EXTERMINATE
         Consideration numberOfBugs = new Consideration("pestLevel", Curves.Linear, "Pest Level");
         
+        // --- RECHARGE
+        Consideration batteryLevel = new Consideration("battery", Curves.InverseLinear, "Battery Level");
         
            
         // =============================================
@@ -48,7 +54,8 @@ public class UT_BugBuster : UtilityActionSet
            ...
         */
     
-        Bind(exterminate, numberOfBugs);
+        // Bind(exterminate, numberOfBugs);
+        Bind(recharge, batteryLevel);
         
     
         // ==========================================
@@ -85,6 +92,8 @@ class BT_Exterminate : BehaviourTree
          new ACTION_FireLaser("theBug", "laserDuration"),
          new ACTION_StopMovement("theBug"),
 
+         new ACTION_EnableScript<MB_ConstantRotation>(),
+
          new ACTION_Arrive(
             "theBug",
             "arrivalTolerance",
@@ -92,9 +101,41 @@ class BT_Exterminate : BehaviourTree
          ),
 
          new ACTION_WaitForSeconds("1.5f"), 
-         new ACTION_Destroy("theBug") 
+         new ACTION_Destroy("theBug") ,
+         
+         new ACTION_DisableScript<MB_ConstantRotation>()
         
             
       ); // sequence ends here 
    } // on construction ends here
+   
+   // TODO caldria un OnAbort que deshabiliti Arrive i la rotació constant.
+}
+
+class BT_Recharge : BehaviourTree
+{
+   public override void OnConstruction()
+   {
+      root = new Sequence(
+         // go to the recharging station
+         new ACTION_Arrive("rechargingStation", "0.5f", "5f"),
+         // once there, pulsate
+         new ACTION_EnableScript<Pulsate>(),
+         // recharge
+         new LambdaAction(() =>
+         {
+            if (blackboard.Get<float>("battery") > 99) 
+               return Status.SUCCEEDED;
+            else
+            {
+               ((BugBusterBLACKBOARD)blackboard).RechargeBattery();
+               return Status.RUNNING;
+            }
+         }),
+         
+         // and stop pulsating
+         new ACTION_DisableScript<Pulsate>()
+      );
+      // TODO caldria un OnAbort per parar de pulsar
+   }
 }

@@ -1,8 +1,8 @@
-﻿using UnityEngine;
+using UnityEngine;
 
 namespace MotorBehaviours
 {
-    public class SB_Arrive : LinearMotorBehaviour
+    public class MB_Arrive : LinearMotorBehaviour
     {
         [Header("Arrive Settings")]
         public GameObject target;
@@ -21,7 +21,7 @@ namespace MotorBehaviours
                 Debug.Break();
                 return Vector3.zero;
             }
-            return SB_Arrive.GetDesiredVelocity(me, target.transform.position, toleranceRadius, slowdownRadius);
+            return MB_Arrive.GetDesiredVelocity(me, target.transform.position, toleranceRadius, slowdownRadius);
         }
         
         // Math is done in this method. Also available for external calls (delegation)
@@ -39,7 +39,7 @@ namespace MotorBehaviours
             // B. DELEGATION: If we are outside the slowdown zone, we behave exactly like Seek
             if (distance > slowdown)
             {
-                return SB_Seek.GetDesiredVelocity(me, targetPosition);
+                return MB_Seek.GetDesiredVelocity(me, targetPosition);
             }
 
             // C. Inside slowdown zone: calculate the proportional speed

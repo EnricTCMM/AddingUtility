@@ -11,7 +11,7 @@ public class FSM_SeedCollecting : FiniteStateMachine
      * For instance: steering behaviours, blackboard, ...*/
 
     private ANT_Blackboard blackboard;
-    private SB_Arrive arrive;
+    private MB_Arrive arrive;
     private GameObject theSeed;
     private bool transportingSeed = false;
     
@@ -22,7 +22,7 @@ public class FSM_SeedCollecting : FiniteStateMachine
          * Usually this code includes .GetComponent<...> invocations */
         
         blackboard = GetComponent<ANT_Blackboard>();   
-        arrive = GetComponent<SB_Arrive>(); 
+        arrive = GetComponent<MB_Arrive>(); 
         
         base.OnEnter(); // do not remove
     }

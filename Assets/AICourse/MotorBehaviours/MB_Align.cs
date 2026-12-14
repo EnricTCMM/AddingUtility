@@ -1,7 +1,7 @@
-﻿using UnityEngine;
+using UnityEngine;
 namespace MotorBehaviours
 {
-    public class SB_Align : AngularMotorBehaviour
+    public class MB_Align : AngularMotorBehaviour
     {
         [Header("Align/Face Settings")]
         public GameObject target;
@@ -23,7 +23,7 @@ namespace MotorBehaviours
             }
 
             // Delegation: We extract the Z angle of the target and pass it to the math function
-            return SB_Align.GetDesiredAngularSpeed(me, target.transform.eulerAngles.z, toleranceRadius, slowdownRadius);
+            return MB_Align.GetDesiredAngularSpeed(me, target.transform.eulerAngles.z, toleranceRadius, slowdownRadius);
         }
 
         // 2. Static method (Pure math, open for delegation from other behaviors like LWYG)

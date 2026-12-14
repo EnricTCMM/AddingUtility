@@ -1,16 +1,16 @@
-﻿using System.Collections.Generic;
+using System.Collections.Generic;
 using AICourse.Utilities;
 using UnityEngine;
 
 namespace MotorBehaviours
 {
-    public class SB_Alignment : LinearMotorBehaviour
+    public class MB_Separation : LinearMotorBehaviour
     {
-        [Header("Group Registry")]
+        [Header("Flock Registry")]
         public BoidRegistry registry;
 
-        [Header("Alignment Settings")]
-        public float alignmentThreshold = 5f;
+        [Header("Separation Settings")]
+        public float repulsionThreshold = 2f;
         
         [Header("Vision Settings")]
         public bool applyVision = false;
@@ -28,24 +28,24 @@ namespace MotorBehaviours
             }
 
             // We pass the inspector variables to the static math method
-            return SB_Alignment.GetDesiredVelocity(me, registry, alignmentThreshold, applyVision, coneOfVisionAngle);
+            return MB_Separation.GetDesiredVelocity(me, registry, repulsionThreshold, applyVision, coneOfVisionAngle);
         }
 
-        // Math is done in this method. Also available for external calls (delegation)
+        // Math is done in this method. Also available for external calls
         public static Vector3? GetDesiredVelocity(MotorManager me, BoidRegistry boidRegistry, float threshold, bool useVision, float visionAngle)
         {
             // Safe exit to prevent NullReferenceException if called dynamically without a valid registry
             if (boidRegistry == null)
             {
-                Debug.LogWarning($"[MotorBehaviours] Warning: Alignment invoked with a null BoidRegistry.");
+                Debug.LogWarning($"[MotorBehaviours] Warning: Separation invoked with a null BoidRegistry.");
                 return null; // Abstention
             }
 
             // High-efficiency roster retrieval O(1)
             List<GameObject> targets = boidRegistry.GetMembers();
             
-            Vector3 averageVelocity = Vector3.zero;
-            int mates = 0;
+            Vector3 totalDesiredVelocity = Vector3.zero;
+            int neighborsCount = 0;
 
             foreach (GameObject target in targets)
             {
@@ -55,10 +55,17 @@ namespace MotorBehaviours
                     continue;
                 }
 
-                float distanceToTarget = (target.transform.position - me.transform.position).magnitude;
+                Vector3 directionToTarget = target.transform.position - me.transform.position;
+                float distanceToTarget = directionToTarget.magnitude;
 
-                // Disregard distant targets
+                // Disregard distant targets outside our personal space
                 if (distanceToTarget > threshold) 
+                {
+                    continue;
+                }
+                
+                // Safety check: Avoid exact position overlap to prevent zero division on normalization
+                if (distanceToTarget < 0.001f)
                 {
                     continue;
                 }
@@ -72,36 +79,30 @@ namespace MotorBehaviours
                     }
                 }
 
-                // To align, we need the actual velocity of the neighbor.
-                // We extract it from their MotorManager.
-                MotorManager targetManager = target.GetComponent<MotorManager>();
-                if (targetManager != null)
-                {
-                    // Accumulate velocities to calculate the average later
-                    averageVelocity += targetManager.currentVelocity;
-                    mates++;
-                }
-                else
-                {
-                    // Fail Fast: we need a valid MotorManager to retrieve the velocity
-                    Debug.LogError($"[MotorBehaviours] Critical Error: Target '{target.name}' in Alignment contains no MotorManager.");
-                    Debug.Break();
-                }
+                // Calculate how strong the separation should be.
+                // The closer the neighbor, the stronger the velocity away from them.
+                float separationStrength = me.maxSpeed * (threshold - distanceToTarget) / threshold;
+                
+                // Accumulate the velocity pointing AWAY from the target
+                totalDesiredVelocity -= directionToTarget.normalized * separationStrength;
+                
+                neighborsCount++;
                 
             } // End of iteration over all registered group members
 
-            // If there are no mates around we abstain completely
-            if (mates == 0)
+            // If there are no neighbors in our personal space, we abstain completely
+            if (neighborsCount == 0)
             {
                 return null;
             }
 
-            // Calculate the actual average velocity of the local flock
-            averageVelocity /= mates;
+            // Clip the total velocity so we don't break the maxSpeed architectural rule
+            if (totalDesiredVelocity.magnitude > me.maxSpeed)
+            {
+                totalDesiredVelocity = totalDesiredVelocity.normalized * me.maxSpeed;
+            }
 
-            // EXPLICIT DELEGATION TO VELOCITY MATCH
-            // We mathematically delegate the actual steering calculation to our generic velocity matcher
-            return SB_VelocityMatch.GetDesiredVelocity(me, averageVelocity);
+            return totalDesiredVelocity;
         }
     }
 }

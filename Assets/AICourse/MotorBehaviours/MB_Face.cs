@@ -1,9 +1,9 @@
-﻿using AICourse.Utilities;
+using AICourse.Utilities;
 using UnityEngine;
 
 namespace MotorBehaviours
 {
-    public class SB_Face : AngularMotorBehaviour
+    public class MB_Face : AngularMotorBehaviour
     {
         [Header("Face Settings")]
         public GameObject target;
@@ -28,7 +28,7 @@ namespace MotorBehaviours
             float targetAngle = Utils.VectorToOrientation(direction);
 
             // 3. DELEGATION!!!
-            return SB_Align.GetDesiredAngularSpeed(me, targetAngle, toleranceRadius, slowdownRadius);
+            return MB_Align.GetDesiredAngularSpeed(me, targetAngle, toleranceRadius, slowdownRadius);
         }
         
     }

@@ -20,7 +20,7 @@ public class FishboneInitializer : MonoBehaviour
         TimeToLive timeToLive = go.AddComponent<TimeToLive>();
         timeToLive.secondsToLive=this.GetComponent<TimeToLive>().secondsToLive+1;
         
-        SB_Seek seek = GetComponent<SB_Seek>();
+        MB_Seek seek = GetComponent<MB_Seek>();
         seek.target = go;
         seek.Enable();
     }

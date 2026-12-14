@@ -1,7 +1,7 @@
-﻿using UnityEngine;
+using UnityEngine;
 namespace MotorBehaviours
 {
-    public class SB_Seek : LinearMotorBehaviour
+    public class MB_Seek : LinearMotorBehaviour
     {
         [Header("Seek Settings")]
         public GameObject target;
@@ -16,7 +16,7 @@ namespace MotorBehaviours
                 return Vector3.zero;
             }
             
-            return SB_Seek.GetDesiredVelocity(me, target.transform.position);
+            return MB_Seek.GetDesiredVelocity(me, target.transform.position);
         }
         
         // Math is done in this method

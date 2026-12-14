@@ -1,22 +1,17 @@
-﻿using System;
+using System;
 using UnityEngine;
 
 namespace MotorBehaviours
 {
-    public class SB_Evade : LinearMotorBehaviour
+    public class MB_Pursue : LinearMotorBehaviour
     {
-        [Header("Evade Settings")]
+        [Header("Pursue Settings")]
         public GameObject target;
         public float maxPredictionTime = 3f;
         
-        [Tooltip("If >0, the agent will not evade if the current target position is too far away")]
-        public float maxEvadeDistance = 0f;
-        
-        [Tooltip("If true, it will log an error when no target is assigned.")]
-        public bool signalErrorIfNoTarget = true;
-        
-        [Header("Debug")]
-        public bool showGizmos = false;
+        [Header("Debug Settings")]
+        [Tooltip("If true, a red cross will appear at the predicted future position.")]
+        public bool showGizmos = true;
         
         // --- State variables for Gizmo drawing ---
         private Vector3 futurePositionForGizmo;
@@ -28,32 +23,24 @@ namespace MotorBehaviours
             // Reset gizmo state every frame
             shouldDrawGizmo = false;
 
-            // Fail Fast & Abstention: Mimicking SB_Flee logic
+            // Fail Fast: Check if target is missing
             if (target == null)
             {
-                // no-target means no-menace, so the behaviour abstains and returns null
-                if (!signalErrorIfNoTarget) 
-                {
-                    return null; 
-                }
-                else
-                {
-                    Debug.LogError($"[MotorBehaviours] Critical Error: No target in {GetType().Name} in GameObject '{gameObject.name}'.");
-                    return null; 
-                }
+                Debug.LogError($"[MotorBehaviours] Critical Error: Missing Target on {GetType().Name} component of GameObject '{gameObject.name}'.");
+                Debug.Break();
+                return Vector3.zero;
             }
-            
-            // Fail Fast: Check if target lacks a MotorManager
+            // Fail Fast: Check if target lacks a  MotorManager
             MotorManager targetManager = target.GetComponent<MotorManager>();
             if (targetManager == null)
             {
                 Debug.LogError($"[MotorBehaviours] Critical Error: target '{target.name}' lacks a MotorManager in {GetType().Name} component of GameObject '{gameObject.name}'.");
                 Debug.Break();
-                return Vector3.zero; 
+                return Vector3.zero;
             }
 
             // We use the out parameter to extract the calculated future position
-            Vector3? desiredVelocity = SB_Evade.GetDesiredVelocity(me, target, maxPredictionTime, maxEvadeDistance, out futurePositionForGizmo);
+            Vector3? desiredVelocity = MB_Pursue.GetDesiredVelocity(me, target, maxPredictionTime, out futurePositionForGizmo);
             
             // If the calculation was successful, authorize the Gizmo drawing
             if (desiredVelocity != null)
@@ -64,52 +51,48 @@ namespace MotorBehaviours
             return desiredVelocity;
         }
 
-        // Intermediate method. Retrieves target's info
-        public static Vector3? GetDesiredVelocity(MotorManager me, GameObject target, float maxPredictionTime, float maxFleeDistance, out Vector3 futurePosition)
+        // Intermediate method. Retrives target's info
+        // Modified to include an 'out' parameter to bubble up the future position
+        public static Vector3? GetDesiredVelocity(MotorManager me, GameObject target, float maxPredictionTime, out Vector3 futurePosition)
         {
             futurePosition = Vector3.zero;
 
-            // Safe exit to prevent NullReferenceException if called dynamically without a valid target
+            // Fail Fast: Check if target is missing
             if (target == null)
             {
-                Debug.LogWarning($"[MotorBehaviours] Warning: evading from null target in {nameof(SB_Evade)}");
-                return null; // Abstention
+                Debug.LogError($"[MotorBehaviours] Critical Error: Missing Target in Pursue");
+                Debug.Break();
+                return Vector3.zero;
             }
-            
+            // Fail Fast: Check if target lacks a  MotorManager
             MotorManager targetManager = target.GetComponent<MotorManager>();
             if (targetManager == null)
             {
-                Debug.LogError($"[MotorBehaviours] Critical Error: Target '{target.name}' in Evade contains no MotorManager.");
+                Debug.LogError($"[MotorBehaviours] Critical Error: Target '{target.name}' in Pursue contains no MotorManager.");
                 Debug.Break();
                 return Vector3.zero;
             }
 
-            // Target's velocity is provided by the target's MotorManager.
+            // target's velocity is provided by the target's MotorManager.
             Vector3 targetVelocity = targetManager.currentVelocity;
             
-            return SB_Evade.GetDesiredVelocity(me, target.transform.position, targetVelocity, maxPredictionTime, maxFleeDistance, out futurePosition);
+            return MB_Pursue.GetDesiredVelocity(me, target.transform.position, targetVelocity, maxPredictionTime, out futurePosition);
         }
 
         // Math is done in this method. Also available for external calls (delegation)
-        public static Vector3? GetDesiredVelocity(MotorManager me, Vector3 targetPosition, Vector3 targetVelocity, float maxPredictionTime, float maxFleeDistance, out Vector3 futurePosition)
+        // Modified to include an 'out' parameter to bubble up the future position
+        public static Vector3? GetDesiredVelocity(MotorManager me, Vector3 targetPosition, Vector3 targetVelocity, float maxPredictionTime, out Vector3 futurePosition)
         {
             Vector3 directionToTarget = targetPosition - me.transform.position;
             float distanceToTarget = directionToTarget.magnitude;
 
-            // --- CLASSIC PRESENT PANIC ---
-            // We evaluate the distance against the CURRENT position of the threat.
-            // If the threat is currently outside our panic radius, we abstain.
-            if (maxFleeDistance > 0 && distanceToTarget > maxFleeDistance)
-            {
-                futurePosition = Vector3.zero;
-                return null; 
-            }
-
             // PREDICT TIME TO TARGET
+            // We use me.maxSpeed instead of current velocity to avoid division by zero
+            // and to ensure a stable prediction even if the agent is currently stopped.
             float predictedTimeToTarget = 0f;
             if (me.maxSpeed > 0.001f)
             {
-                predictedTimeToTarget = distanceToTarget / targetVelocity.magnitude;
+                predictedTimeToTarget = distanceToTarget / me.maxSpeed;
             }
 
             // Cap the prediction time so the agent doesn't predict too far into the future
@@ -121,16 +104,9 @@ namespace MotorBehaviours
             // CALCULATE FUTURE POSITION
             futurePosition = targetPosition + (targetVelocity * predictedTimeToTarget);
             
-            // EDGE CASE PREVENTION: "Fleeing from myself"
-            if ((futurePosition - me.transform.position).sqrMagnitude < 0.01f)
-            {
-                // We pass 0f as maxEvadeDistance because we already handled the abstention logic above
-                return SB_Flee.GetDesiredVelocity(me, targetPosition, 0f);
-            }
-
-            // EXPLICIT DELEGATION TO FLEE
-            // We pass 0f as maxEvadeDistance because we already handled the abstention logic above
-            return SB_Flee.GetDesiredVelocity(me, futurePosition, 0f);
+            // EXPLICIT DELEGATION TO SEEK
+            // We mathematically delegate the actual steering calculation to SB_Seek
+            return MB_Seek.GetDesiredVelocity(me, futurePosition);
         }
 
         // --- Gizmo Drawing ---
@@ -139,7 +115,7 @@ namespace MotorBehaviours
             // Only draw while playing, if the inspector checkbox is true, and we have a valid calculated position
             if (showGizmos && Application.isPlaying && shouldDrawGizmo)
             {
-                Gizmos.color = Color.blue; 
+                Gizmos.color = Color.red;
                 
                 // Adjust this value to make the cross bigger or smaller
                 float crossSize = 2f; 

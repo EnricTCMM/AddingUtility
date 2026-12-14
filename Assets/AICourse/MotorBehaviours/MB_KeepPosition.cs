@@ -1,10 +1,10 @@
-﻿
+
 using AICourse.Utilities;
 using UnityEngine;
 
 namespace MotorBehaviours
 {
-    public class SB_KeepPosition : LinearMotorBehaviour
+    public class MB_KeepPosition : LinearMotorBehaviour
     {
         [Header("Target Settings")]
         public GameObject target;
@@ -38,7 +38,7 @@ namespace MotorBehaviours
 
             //  DELEGATION 
             // Pass the calculated coordinate to the static math function of SB_Arrive
-            return SB_Arrive.GetDesiredVelocity(me, desiredPosition, arriveRadius, slowDownRadius);
+            return MB_Arrive.GetDesiredVelocity(me, desiredPosition, arriveRadius, slowDownRadius);
         }
     }
 }

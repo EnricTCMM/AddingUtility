@@ -8,8 +8,8 @@ public class FSM_MouseFeed : FiniteStateMachine
 {
     
     private MOUSE_Blackboard blackboard;
-    private SB_Wander wander;
-    private SB_Arrive arrive;
+    private MB_Wander wander;
+    private MB_Arrive arrive;
     private float timeSinceLastBite;
     private GameObject cheese;
 
@@ -19,8 +19,8 @@ public class FSM_MouseFeed : FiniteStateMachine
          * It's equivalent to the on enter actionName of any state 
          * Usually this code includes .GetComponent<...> invocations */
         blackboard = GetComponent<MOUSE_Blackboard>();
-        wander = GetComponent<SB_Wander>();
-        arrive = GetComponent<SB_Arrive>();
+        wander = GetComponent<MB_Wander>();
+        arrive = GetComponent<MB_Arrive>();
         base.OnEnter(); // do not remove
     }
 

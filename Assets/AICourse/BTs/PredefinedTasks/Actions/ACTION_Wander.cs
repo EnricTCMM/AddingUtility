@@ -1,13 +1,13 @@
-﻿using BTs;
+using BTs;
 using MotorBehaviours;
 
 public class ACTION_Wander : Action
 {
-    private SB_Wander wander; 
+    private MB_Wander wander; 
 
     public override void OnInitialize()
     {
-        wander = GetComponent<SB_Wander>();
+        wander = GetComponent<MB_Wander>();
         // we should consider a fail fast approach here, if the component is not found
         
         wander.Enable();

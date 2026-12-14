@@ -13,14 +13,14 @@ public class WanderPingPongAB : FiniteStateMachine
     public float initialSeekWeight = 0.2f;
     public float seekIncrement = 0.1f; 
     
-    private SB_Wander wanderAround;
+    private MB_Wander wanderAround;
     private DynamicBlackboard blackboard;
     
     private float elapsedTime = 0;
     
     public override void OnEnter()
     {
-        wanderAround = GetComponent<SB_Wander>(); // should be off
+        wanderAround = GetComponent<MB_Wander>(); // should be off
         blackboard = GetComponent<DynamicBlackboard>();
         
         locationA = blackboard.Get<GameObject>(keyLocationA);

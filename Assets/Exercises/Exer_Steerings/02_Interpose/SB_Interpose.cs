@@ -73,7 +73,7 @@ namespace MotorBehaviours
                  targetB.transform.position) * 0.5f;
 
             // Explicit delegation to Arrive.
-            return SB_Arrive.GetDesiredVelocity(
+            return MB_Arrive.GetDesiredVelocity(
                 me,
                 midpoint,
                 toleranceRadius,

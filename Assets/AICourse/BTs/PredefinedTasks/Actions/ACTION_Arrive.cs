@@ -1,4 +1,4 @@
-﻿using UnityEngine;
+using UnityEngine;
 using BTs;
 using MotorBehaviours;
 
@@ -15,11 +15,11 @@ class ACTION_Arrive : Action
         this.keySlowDownRadius = keySlowDownRadius;
     }
 
-    private SB_Arrive arrive;
+    private MB_Arrive arrive;
 
     public override void OnInitialize()
     {
-        arrive = GetComponent<SB_Arrive>();
+        arrive = GetComponent<MB_Arrive>();
         
         arrive.target = blackboard.Get<GameObject>(keyTarget);
         arrive.toleranceRadius = 0.0f; // minimum tolerance.

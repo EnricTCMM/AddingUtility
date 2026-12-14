@@ -1,4 +1,4 @@
-﻿using System.Collections.Generic;
+using System.Collections.Generic;
 using UnityEngine;
 
 namespace MotorBehaviours
@@ -68,10 +68,10 @@ namespace MotorBehaviours
             Debug.Log("Invoking setSeparation");
             foreach (GameObject member in members)
             {
-                SB_Separation separation = member.GetComponent<SB_Separation>();
+                MB_Separation separation = member.GetComponent<MB_Separation>();
                 if (separation!=null) separation.repulsionThreshold=value;
                 
-                SB_Flocking flocking = member.GetComponent<SB_Flocking>();
+                MB_Flocking flocking = member.GetComponent<MB_Flocking>();
                 if (flocking!=null) flocking.separationThreshold=value;
             }
         }
@@ -80,10 +80,10 @@ namespace MotorBehaviours
         {
             foreach (GameObject member in members)
             {
-                SB_Cohesion cohesion = member.GetComponent<SB_Cohesion>();
+                MB_Cohesion cohesion = member.GetComponent<MB_Cohesion>();
                 if (cohesion!=null) cohesion.cohesionThreshold=value;
                 
-                SB_Flocking flocking = member.GetComponent<SB_Flocking>();
+                MB_Flocking flocking = member.GetComponent<MB_Flocking>();
                 if (flocking!=null) flocking.cohesionThreshold=value;
             }
         }
@@ -110,7 +110,7 @@ namespace MotorBehaviours
         {
             foreach (GameObject member in members)
             {
-                SB_Flocking sb = member.GetComponent<SB_Flocking>();
+                MB_Flocking sb = member.GetComponent<MB_Flocking>();
                 if (sb != null) sb.coneOfVisionAngle = value;
             } 
         }
@@ -119,7 +119,7 @@ namespace MotorBehaviours
         {
             foreach (GameObject member in members)
             {
-                SB_Flocking sb = member.GetComponent<SB_Flocking>();
+                MB_Flocking sb = member.GetComponent<MB_Flocking>();
                 sb.alignmentThreshold = value;
             }
         }
@@ -128,7 +128,7 @@ namespace MotorBehaviours
         {
             foreach (GameObject member in members)
             {
-                SB_Flocking sb = member.GetComponent<SB_Flocking>();
+                MB_Flocking sb = member.GetComponent<MB_Flocking>();
                 sb.alignmentWeight = value;
             }
         }
@@ -137,10 +137,10 @@ namespace MotorBehaviours
         {
             foreach (GameObject member in members)
             {
-                SB_Separation separation = member.GetComponent<SB_Separation>();
+                MB_Separation separation = member.GetComponent<MB_Separation>();
                 if (separation!=null) separation.blendingWeight=value;
                 
-                SB_Flocking sb = member.GetComponent<SB_Flocking>();
+                MB_Flocking sb = member.GetComponent<MB_Flocking>();
                 if (sb!=null) sb.separationWeight = value;
             }
         }
@@ -149,7 +149,7 @@ namespace MotorBehaviours
         {
             foreach (GameObject member in members)
             {
-                SB_Flocking sb = member.GetComponent<SB_Flocking>();
+                MB_Flocking sb = member.GetComponent<MB_Flocking>();
                 sb.cohesionWeight = value;
             }
         }
@@ -158,7 +158,7 @@ namespace MotorBehaviours
         {
             foreach (GameObject member in members )
             {
-                SB_Flocking sb = member.GetComponent<SB_Flocking>();
+                MB_Flocking sb = member.GetComponent<MB_Flocking>();
                 sb.attractionWeight = val;  
             }
         }

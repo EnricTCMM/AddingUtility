@@ -1,16 +1,17 @@
-﻿using System.Collections.Generic;
+using System.Collections.Generic;
 using AICourse.Utilities;
 using UnityEngine;
 
+
 namespace MotorBehaviours
 {
-    public class SB_Separation : LinearMotorBehaviour
+    public class MB_Cohesion : LinearMotorBehaviour
     {
         [Header("Flock Registry")]
         public BoidRegistry registry;
 
-        [Header("Separation Settings")]
-        public float repulsionThreshold = 2f;
+        [Header("Cohesion Settings")]
+        public float cohesionThreshold = 5f;
         
         [Header("Vision Settings")]
         public bool applyVision = false;
@@ -28,7 +29,7 @@ namespace MotorBehaviours
             }
 
             // We pass the inspector variables to the static math method
-            return SB_Separation.GetDesiredVelocity(me, registry, repulsionThreshold, applyVision, coneOfVisionAngle);
+            return MB_Cohesion.GetDesiredVelocity(me, registry, cohesionThreshold, applyVision, coneOfVisionAngle);
         }
 
         // Math is done in this method. Also available for external calls
@@ -37,15 +38,15 @@ namespace MotorBehaviours
             // Safe exit to prevent NullReferenceException if called dynamically without a valid registry
             if (boidRegistry == null)
             {
-                Debug.LogWarning($"[MotorBehaviours] Warning: Separation invoked with a null BoidRegistry.");
+                Debug.LogWarning($"[MotorBehaviours] Warning: Cohesion invoked with a null BoidRegistry.");
                 return null; // Abstention
             }
 
             // High-efficiency roster retrieval O(1)
             List<GameObject> targets = boidRegistry.GetMembers();
             
-            Vector3 totalDesiredVelocity = Vector3.zero;
-            int neighborsCount = 0;
+            Vector3 centreOfMasses = Vector3.zero;
+            int mates = 0;
 
             foreach (GameObject target in targets)
             {
@@ -55,17 +56,10 @@ namespace MotorBehaviours
                     continue;
                 }
 
-                Vector3 directionToTarget = target.transform.position - me.transform.position;
-                float distanceToTarget = directionToTarget.magnitude;
+                float distanceToTarget = (target.transform.position - me.transform.position).magnitude;
 
-                // Disregard distant targets outside our personal space
+                // Disregard distant targets
                 if (distanceToTarget > threshold) 
-                {
-                    continue;
-                }
-                
-                // Safety check: Avoid exact position overlap to prevent zero division on normalization
-                if (distanceToTarget < 0.001f)
                 {
                     continue;
                 }
@@ -79,30 +73,24 @@ namespace MotorBehaviours
                     }
                 }
 
-                // Calculate how strong the separation should be.
-                // The closer the neighbor, the stronger the velocity away from them.
-                float separationStrength = me.maxSpeed * (threshold - distanceToTarget) / threshold;
-                
-                // Accumulate the velocity pointing AWAY from the target
-                totalDesiredVelocity -= directionToTarget.normalized * separationStrength;
-                
-                neighborsCount++;
+                // Accumulate positions to calculate the center later
+                centreOfMasses += target.transform.position;
+                mates++;
                 
             } // End of iteration over all registered group members
 
-            // If there are no neighbors in our personal space, we abstain completely
-            if (neighborsCount == 0)
+            // If there are no mates around, we abstain completely
+            if (mates == 0)
             {
                 return null;
             }
 
-            // Clip the total velocity so we don't break the maxSpeed architectural rule
-            if (totalDesiredVelocity.magnitude > me.maxSpeed)
-            {
-                totalDesiredVelocity = totalDesiredVelocity.normalized * me.maxSpeed;
-            }
+            // Calculate the actual center of masses (average position)
+            centreOfMasses /= mates;
 
-            return totalDesiredVelocity;
+            // EXPLICIT DELEGATION TO SEEK
+            // We mathematically delegate the actual steering calculation to SB_Seek
+            return MB_Seek.GetDesiredVelocity(me, centreOfMasses);
         }
     }
 }

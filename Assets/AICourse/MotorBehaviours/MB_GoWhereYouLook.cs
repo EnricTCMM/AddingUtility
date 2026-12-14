@@ -1,14 +1,14 @@
-﻿using AICourse.Utilities;
+using AICourse.Utilities;
 using UnityEngine;
 
 namespace MotorBehaviours
 {
-    public class SB_GoWhereYouLook : LinearMotorBehaviour
+    public class MB_GoWhereYouLook : LinearMotorBehaviour
     {
         // The method that is called by the MotorManager
         public override Vector3? GetDesiredVelocity(MotorManager me)
         {
-            return SB_GoWhereYouLook.GetDesiredVelocity(me, 0); 
+            return MB_GoWhereYouLook.GetDesiredVelocity(me, 0); 
         }
 
         // Math is done in this method. Also available for external calls (delegation)
@@ -26,7 +26,7 @@ namespace MotorBehaviours
             
             // 3. EXPLICIT DELEGATION TO SEEK
             // Instead of moving a SURROGATE_TARGET, we pass the coordinates directly to Seek
-            Vector3 seekVelocity =  SB_Seek.GetDesiredVelocity(me, inFrontOfMe);
+            Vector3 seekVelocity =  MB_Seek.GetDesiredVelocity(me, inFrontOfMe);
             
             // adjust to target speed
             if (targetSpeed==0) return seekVelocity;

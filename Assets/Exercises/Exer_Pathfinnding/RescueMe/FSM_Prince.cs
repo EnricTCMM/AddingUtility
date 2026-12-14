@@ -11,7 +11,7 @@ public class FSM_Prince : FiniteStateMachine
 
     private ROYAL_Blackboard blackboard;
     private AstarPathFeeder pathFeeder;
-    private SB_PathFollowing pathFollowing;
+    private MB_PathFollowing pathFollowing;
 
     public override void OnEnter()
     {
@@ -21,7 +21,7 @@ public class FSM_Prince : FiniteStateMachine
 
         blackboard = GetComponent<ROYAL_Blackboard>();
         pathFeeder = GetComponent<AstarPathFeeder>();
-        pathFollowing = GetComponent<SB_PathFollowing>();
+        pathFollowing = GetComponent<MB_PathFollowing>();
 
         base.OnEnter(); // do not remove
     }

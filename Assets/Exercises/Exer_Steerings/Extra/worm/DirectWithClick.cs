@@ -8,18 +8,18 @@ public class DirectWithClick : MonoBehaviour
 
     public bool rightClick = false;
 
-    private SB_Arrive arrive;
-    private SB_Seek seek;
-    private SB_Wander wanderAround;
+    private MB_Arrive arrive;
+    private MB_Seek seek;
+    private MB_Wander wanderAround;
     private Component xAndSpin;
     private int buttonNumber;
     private GameObject target;
 
     void Start()
     {
-        arrive = GetComponent<SB_Arrive>();
-        seek = GetComponent<SB_Seek>();
-        wanderAround = GetComponent<SB_Wander>();
+        arrive = GetComponent<MB_Arrive>();
+        seek = GetComponent<MB_Seek>();
+        wanderAround = GetComponent<MB_Wander>();
         xAndSpin = GetComponent("SeekAndSpin");
         if (xAndSpin == null || !((MonoBehaviour)xAndSpin).enabled) xAndSpin=  GetComponent("ArriveAndSpin");
         target = new GameObject(); target.SetActive(false);

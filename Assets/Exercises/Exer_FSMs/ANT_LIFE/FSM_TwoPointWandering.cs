@@ -8,7 +8,7 @@ public class FSM_TwoPointWandering : FiniteStateMachine
 {
 
 
-    private SB_Wander wanderAround;
+    private MB_Wander wanderAround;
     private ANT_Blackboard blackboard;
 
     private float elapsedTime = 0;
@@ -21,7 +21,7 @@ public class FSM_TwoPointWandering : FiniteStateMachine
          * Usually this code includes .GetComponent<...> invocations */
 
         blackboard = GetComponent<ANT_Blackboard>();
-        wanderAround = GetComponent<SB_Wander>();
+        wanderAround = GetComponent<MB_Wander>();
         wanderAround.attractionWeight = blackboard.initialAttractorWeight;
 
         base.OnEnter(); // do not remove

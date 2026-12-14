@@ -11,8 +11,8 @@ public class FSM_Ghost : FiniteStateMachine
     
     private MotorManager motor;
     private GHOST_Blackboard blackboard;
-    private SB_Seek seek;
-    private SB_Pursue pursue;
+    private MB_Seek seek;
+    private MB_Pursue pursue;
     private float normalSpeed;
     private float elapsedTime;
     private GameObject nerd;
@@ -24,8 +24,8 @@ public class FSM_Ghost : FiniteStateMachine
          * Usually this code includes .GetComponent<...> invocations */
         
         blackboard = GetComponent<GHOST_Blackboard>();  
-        seek = GetComponent<SB_Seek>();
-        pursue = GetComponent<SB_Pursue>(); 
+        seek = GetComponent<MB_Seek>();
+        pursue = GetComponent<MB_Pursue>(); 
         motor = GetComponent<MotorManager>();
         normalSpeed = motor.maxSpeed;
         

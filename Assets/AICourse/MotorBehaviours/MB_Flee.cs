@@ -1,9 +1,9 @@
-﻿using AICourse.Utilities;
+using AICourse.Utilities;
 using UnityEngine;
 
 namespace MotorBehaviours
 {
-    public class SB_Flee : LinearMotorBehaviour
+    public class MB_Flee : LinearMotorBehaviour
     {
         [Header("Flee Settings")]
         public GameObject target;
@@ -24,11 +24,11 @@ namespace MotorBehaviours
                 }
                 else
                 {
-                    Debug.LogError($"[MotorBehaviours] Critical Error: No target in {nameof(SB_Flee)} in GameObject '{gameObject.name}'.");
+                    Debug.LogError($"[MotorBehaviours] Critical Error: No target in {nameof(MB_Flee)} in GameObject '{gameObject.name}'.");
                     return null;
                 }
             }
-            return SB_Flee.GetDesiredVelocity(me, target, maxFleeDistance);
+            return MB_Flee.GetDesiredVelocity(me, target, maxFleeDistance);
         }
 
         public static Vector3? GetDesiredVelocity(MotorManager me, GameObject target, float maxFleeDistance)
@@ -36,7 +36,7 @@ namespace MotorBehaviours
             // Safe exit to prevent NullReferenceException if called dynamically without a valid target
             if (target == null)
             {
-                Debug.LogWarning($"[MotorBehaviours] Warning: fleeing from null target in {nameof(SB_Flee)}");
+                Debug.LogWarning($"[MotorBehaviours] Warning: fleeing from null target in {nameof(MB_Flee)}");
                 return null; // abstention
             }
             return GetDesiredVelocity(me, target.transform.position, maxFleeDistance);
@@ -63,7 +63,7 @@ namespace MotorBehaviours
             }
 
             // Flee is mathematically the exact opposite of Seek
-            return -SB_Seek.GetDesiredVelocity(me, targetPosition);
+            return -MB_Seek.GetDesiredVelocity(me, targetPosition);
         }
     }
 }

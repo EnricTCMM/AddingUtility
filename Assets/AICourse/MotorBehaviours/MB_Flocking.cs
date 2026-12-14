@@ -1,10 +1,10 @@
-﻿
+
 
 using UnityEngine;
 
 namespace MotorBehaviours
 {
-    public class SB_Flocking : LinearMotorBehaviour
+    public class MB_Flocking : LinearMotorBehaviour
     {
         [Header("Flock Registry")]
         public BoidRegistry registry;
@@ -51,7 +51,7 @@ namespace MotorBehaviours
             float totalActiveWeight = 0f;
 
             // --- 1. SEPARATION INGREDIENT ---
-            Vector3? separationVelocity = SB_Separation.GetDesiredVelocity(
+            Vector3? separationVelocity = MB_Separation.GetDesiredVelocity(
                 me, registry, separationThreshold, false, 360f
             );
             
@@ -63,7 +63,7 @@ namespace MotorBehaviours
             }
 
             // --- 2. COHESION INGREDIENT ---
-            Vector3? cohesionVelocity = SB_Cohesion.GetDesiredVelocity(
+            Vector3? cohesionVelocity = MB_Cohesion.GetDesiredVelocity(
                 me, registry, cohesionThreshold, applyVision, coneOfVisionAngle
             );
             
@@ -74,7 +74,7 @@ namespace MotorBehaviours
             }
 
             // --- 3. ALIGNMENT INGREDIENT ---
-            Vector3? alignmentVelocity = SB_Alignment.GetDesiredVelocity(
+            Vector3? alignmentVelocity = MB_Alignment.GetDesiredVelocity(
                 me, registry, alignmentThreshold, applyVision, coneOfVisionAngle
             );
             
@@ -87,7 +87,7 @@ namespace MotorBehaviours
             // --- 4. ATTRACTOR INGREDIENT (FLOCKING AROUND) ---
             if (attractor != null && attractionWeight > 0f)
             {
-                Vector3 attractorVelocity = SB_Seek.GetDesiredVelocity(me, attractor.transform.position);
+                Vector3 attractorVelocity = MB_Seek.GetDesiredVelocity(me, attractor.transform.position);
                 // Seek returns a Vector3, not nullable, so we apply it directly
                 blendedVelocity += attractorVelocity * attractionWeight;
                 totalActiveWeight += attractionWeight;

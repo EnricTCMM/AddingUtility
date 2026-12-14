@@ -10,7 +10,7 @@ public class FSM_PerilFleeing : FiniteStateMachine
      * For instance: steering behaviours, blackboard, ...*/
     
     private ANT_Blackboard blackboard;
-    private SB_Flee flee;
+    private MB_Flee flee;
     private MotorManager motorManager;
     private GameObject predator;
     private float normalSpeed;
@@ -21,7 +21,7 @@ public class FSM_PerilFleeing : FiniteStateMachine
          * It's equivalent to the on enter action of any state 
          * Usually this code includes .GetComponent<...> invocations */
         blackboard = GetComponent<ANT_Blackboard>();
-        flee = GetComponent<SB_Flee>();
+        flee = GetComponent<MB_Flee>();
         motorManager = GetComponent<MotorManager>();
         normalSpeed = motorManager.maxSpeed;
         base.OnEnter(); // do not remove

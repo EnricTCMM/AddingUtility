@@ -1,9 +1,9 @@
-﻿using AICourse.Utilities;
+using AICourse.Utilities;
 using UnityEngine;
 
 namespace MotorBehaviours
 {
-    public class SB_Wander : LinearMotorBehaviour
+    public class MB_Wander : LinearMotorBehaviour
     {
         [Header("Wander Settings")]
         public float wanderRadius = 10f;
@@ -70,7 +70,7 @@ namespace MotorBehaviours
 
             // pure wander intention (just seek the surrogate target). Modulus of returned 
             // velocity is 0 or maxSpeed. 
-            Vector3 wanderVelocity = SB_Seek.GetDesiredVelocity(me, surrogateTargetPosition);
+            Vector3 wanderVelocity = MB_Seek.GetDesiredVelocity(me, surrogateTargetPosition);
 
             // SORT OF A FAIL FAST...
             if (attractionWeight > 0.0 && attractor == null)
@@ -80,7 +80,7 @@ namespace MotorBehaviours
             
             if (attractor != null)
             {
-                Vector3 attractorVelocity = SB_Seek.GetDesiredVelocity(me, attractor.transform.position);
+                Vector3 attractorVelocity = MB_Seek.GetDesiredVelocity(me, attractor.transform.position);
                 //return Vector3.Lerp(wanderVelocity, attractorVelocity, attractionWeight);
                 // previous line equivalent to this:
                 return attractorVelocity * attractionWeight + wanderVelocity * (1 - attractionWeight);

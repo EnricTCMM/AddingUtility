@@ -11,7 +11,7 @@ public class FSM_ZombieCollect : FiniteStateMachine
 
     private ZOMBIE_BLACKBOARD blackboard;
     private AstarPathFeeder pathFeeder;
-    private SB_PathFollowing pathFollowing;
+    private MB_PathFollowing pathFollowing;
     private GameObject theGuts;
     private GameObject depositPoint;
 
@@ -22,7 +22,7 @@ public class FSM_ZombieCollect : FiniteStateMachine
          * Usually this code includes .GetComponent<...> invocations */
         blackboard = GetComponent<ZOMBIE_BLACKBOARD>();
         pathFeeder = GetComponent<AstarPathFeeder>();
-        pathFollowing = GetComponent<SB_PathFollowing>();
+        pathFollowing = GetComponent<MB_PathFollowing>();
 
         base.OnEnter(); // do not remove
     }

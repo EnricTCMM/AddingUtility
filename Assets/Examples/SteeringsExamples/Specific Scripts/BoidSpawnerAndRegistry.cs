@@ -22,7 +22,7 @@ public class BoidSpawnerAndRegistry : BoidRegistry
     {
         GameObject dummy = Instantiate(prefab);
         MotorManager motorManager = dummy.GetComponent<MotorManager>();
-        SB_Flocking flocking = dummy.GetComponent<SB_Flocking>();
+        MB_Flocking flocking = dummy.GetComponent<MB_Flocking>();
         
         maxSpeed = motorManager.maxSpeed;
         maxForce = motorManager.maxForce;
@@ -57,19 +57,19 @@ public class BoidSpawnerAndRegistry : BoidRegistry
         // if this point is reached, it's time to spawn a new instance
         GameObject clone = Instantiate(prefab);
         clone.transform.position = transform.position;
-        clone.GetComponent<SB_Flocking>().registry = registry;
+        clone.GetComponent<MB_Flocking>().registry = registry;
         if (attractor!=null)
         {
-            clone.GetComponent<SB_Flocking>().attractor = attractor;
+            clone.GetComponent<MB_Flocking>().attractor = attractor;
         }
 
         if (created==0)
         {
             // first one and only it
             
-            clone.GetComponent<SB_Flocking>().showFlockingGizmos = true;
+            clone.GetComponent<MB_Flocking>().showFlockingGizmos = true;
             //clone.GetComponent<SB_Wander>().showWanderGizmos = true;
-            clone.GetComponent<SB_ObstacleAvoidance>().showWhiskers = true;
+            clone.GetComponent<MB_ObstacleAvoidance>().showWhiskers = true;
 
             if (attractor!=null)
             {

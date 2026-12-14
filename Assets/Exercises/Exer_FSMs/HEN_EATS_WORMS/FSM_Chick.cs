@@ -9,8 +9,8 @@ public class FSM_Chick : FiniteStateMachine
      * states and transitions and/or set in OnEnter or used in OnExit 
      * For instance: steering behaviours, blackboard, ...*/
 
-    private SB_Wander wanderAround;
-    private SB_Flee flee;
+    private MB_Wander wanderAround;
+    private MB_Flee flee;
     private MotorManager motorManager;
     private HEN_Blackboard blackboard;
     public GameObject theHen;
@@ -21,9 +21,9 @@ public class FSM_Chick : FiniteStateMachine
          * It's equivalent to the on enter actionName of any state 
          * Usually this code includes .GetComponent<...> invocations */
 
-        wanderAround = GetComponent<SB_Wander>();
+        wanderAround = GetComponent<MB_Wander>();
         theHen = GameObject.FindGameObjectWithTag("HEN");
-        flee = GetComponent<SB_Flee>();
+        flee = GetComponent<MB_Flee>();
         motorManager = GetComponent<MotorManager>();
         blackboard = theHen.GetComponent<HEN_Blackboard>();
 

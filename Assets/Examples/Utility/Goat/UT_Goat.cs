@@ -71,13 +71,13 @@ class ACTION_Evade : Action
         this.keyTarget = keyTarget;
     }
 
-    private SB_Evade evade;
+    private MB_Evade evade;
     private MotorManager motorManager;
 
     public override void OnInitialize()
     {
-        evade = GetComponent<SB_Evade>();
-        if (evade == null) evade = AddComponent<SB_Evade>();
+        evade = GetComponent<MB_Evade>();
+        if (evade == null) evade = AddComponent<MB_Evade>();
 
         motorManager = GetComponent<MotorManager>();
         motorManager.maxSpeed *= 3;
@@ -164,7 +164,7 @@ class BT_GoatConstrainedWander : BehaviourTree
             new Sequence(
                 new LambdaAction(() =>
                 {
-                    GetComponent<SB_Wander>().attractionWeight = 0.5f;
+                    GetComponent<MB_Wander>().attractionWeight = 0.5f;
                     return Status.SUCCEEDED;
                 }),
                 new ACTION_Wander()
@@ -175,7 +175,7 @@ class BT_GoatConstrainedWander : BehaviourTree
             new Sequence(
                 new LambdaAction(() =>
                 {
-                    GetComponent<SB_Wander>().attractionWeight = 0.05f;
+                    GetComponent<MB_Wander>().attractionWeight = 0.05f;
                     return Status.SUCCEEDED;
                 }),
                 new ACTION_Wander()
