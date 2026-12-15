@@ -42,7 +42,7 @@ public class UT_BugBuster : UtilityActionSet
         Consideration numberOfBugs = new Consideration("pestLevel", Curves.Linear, "Pest Level");
         
         // --- RECHARGE
-        Consideration batteryLevel = new Consideration("battery", Curves.InverseLinear, "Battery Level");
+        Consideration batteryLevel = new Consideration("battery", Curves.INVERTED_MEDIUM_LOGARITHMIC, "Battery Level");
         
            
         // =============================================
@@ -54,7 +54,7 @@ public class UT_BugBuster : UtilityActionSet
            ...
         */
     
-        // Bind(exterminate, numberOfBugs);
+        Bind(exterminate, numberOfBugs);
         Bind(recharge, batteryLevel);
         
     
@@ -66,6 +66,7 @@ public class UT_BugBuster : UtilityActionSet
            SetInertia(sleep, 0.3);
            ...
         */
+        SetInertia(recharge, 0.5f);
         
     } // OnConstruction ends here
     
