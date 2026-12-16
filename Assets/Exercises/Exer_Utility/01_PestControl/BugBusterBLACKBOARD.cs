@@ -5,44 +5,41 @@ public class BugBusterBLACKBOARD : DynamicBlackboard
     [Header("Battery")]
     [Range(0f, 100f)]
     public float battery = 100f;
-    [Min(0f)]
-    public float batteryDrainRate = 1f;
+    public float batteryNormalDrainRate = 1f;
+    public float batteryIdleDrainRate = 0.2f;
+    public float rechargeRate = 10f;
+    public GameObject rechargingStation;
 
     [Header("Pest Control")]
     [Range(0, 20)]
     public int pestLevel = 0;
-
-    [Header("Patrol")]
-    [Range(0f, 1f)]
-    public float patrolUtility = 0.15f;
     
     [Header("Bug Detection")]
     public string bugTag = "BUG";
-    [Min(0.1f)]
     public float detectionRadius = 60f;
-    [Min(0.1f)]
     public float detectionInterval = 1f;
 
     [Header("Laser configuration")] 
     public float laserDuration = 0.5f;
     
-    [Header("Recharge parameters")]
-    public GameObject rechargingStation;
-    public float rechargeRate = 10f;
-    
     [Header("Arrive parameters")]
     public float arrivalTolerance = 2f;
     public float slowdownRadius = 5f;
+    
+    [Header("Idle")]
+    public bool isIdle = false;
+    [Range(0f, 1f)]
+    public float idleUtility = 0.05f;
     
     private float detectionTimer;
     
     private void Update()
     {
         // Battery consumption
-        battery = Mathf.Max(
-            0f,
-            battery - batteryDrainRate * Time.deltaTime
-        );
+        if (isIdle)
+            battery = Mathf.Max(0f, battery - batteryIdleDrainRate * Time.deltaTime);
+        else 
+            battery = Mathf.Max(0f, battery - batteryNormalDrainRate * Time.deltaTime);
 
         // Periodic pest detection
         detectionTimer += Time.deltaTime;

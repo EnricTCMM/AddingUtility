@@ -14,7 +14,7 @@ namespace MotorBehaviours
 
         [Header("Advanced Sensor Settings")]
         [Tooltip("The radius of the central sensor. If > 0, gives the main whisker physical volume (CircleCast). If 0, uses a standard thin line (Raycast).")]
-        public float mainWhiskerRadius = 5f;
+        public float mainWhiskerRadius = 0f;
 
         [Header("Perseverance")]
         [Tooltip("Time to maintain the evasion maneuver after losing sight of the obstacle")]

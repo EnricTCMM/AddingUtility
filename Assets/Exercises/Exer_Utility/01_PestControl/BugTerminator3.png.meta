@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: d87a8507a75225a46a5f13aef3f25e5f
+guid: 184205165988a2446adfcb07a8d90831
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 6746541561542136610
-    second: BugTerminator2_0
+      213: 9200977555501386961
+    second: BugTerminator3_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -96,17 +96,30 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: BugTerminator2_0
+      name: BugTerminator3_0
       rect:
         serializedVersion: 2
-        x: 9
-        y: 36
-        width: 982
-        height: 950
+        x: 12
+        y: 86
+        width: 927
+        height: 938
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 223d0263ec780ad50800000000000000
-      internalID: 6746541561542136610
+      spriteID: 1dc800e765070bf70800000000000000
+      internalID: 9200977555501386961
       vertices: []
       indices: 
       edges: []
@@ -135,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      BugTerminator2_0: 6746541561542136610
+      BugTerminator3_0: 9200977555501386961
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

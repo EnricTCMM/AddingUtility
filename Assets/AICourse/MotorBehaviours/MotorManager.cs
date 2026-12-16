@@ -34,9 +34,9 @@ namespace MotorBehaviours
         public float maxSpeed = 10f;
 
         [Header("Angular Movement Limits (in degrees)")]
-        public float maxTorque = 360f; // torque is the angular equivalent of force (angular force, so to speak)
+        public float maxTorque = 720f; // torque is the angular equivalent of force (angular force, so to speak)
 
-        public float maxAngularSpeed = 90f;
+        public float maxAngularSpeed = 180f;
 
         [Header("Rotational Policy Settings")] public RotationalPolicy rotationalPolicy = RotationalPolicy.NONE;
 

@@ -21,6 +21,8 @@ public class UT_BugBuster : UtilityActionSet
         exterminate.Name = "Exterminate";
         Action recharge = new BT_Recharge();
         recharge.Name = "Recharge";
+        Action idle = new BT_IdleMode();
+        idle.Name = "Idle";
     
         // ==========================================
         // 2. CONSIDERATIONS & SCORERS
@@ -39,11 +41,14 @@ public class UT_BugBuster : UtilityActionSet
         */
         
         // --- EXTERMINATE
-        Consideration numberOfBugs = new Consideration("pestLevel", Curves.Linear, "Pest Level");
+        Consideration numberOfBugs = new Consideration("pestLevel", Curves.MILD_LOGARITHMIC, "Pest Level");
         
         // --- RECHARGE
-        Consideration batteryLevel = new Consideration("battery", Curves.INVERTED_MEDIUM_LOGARITHMIC, "Battery Level");
+        Consideration batteryLevel = new Consideration("battery", Curves.INVERTED_MEDIUM_SIGMOID, "Battery Level");
         
+        
+        // --- IDLE MODE
+        Consideration iddleConsideration = new Consideration("idleUtility", Curves.Linear, "Idle constant");
            
         // =============================================
         // 3. BINDING ACTIONS TO CONSIDERATIONS/SCORERS
@@ -56,6 +61,7 @@ public class UT_BugBuster : UtilityActionSet
     
         Bind(exterminate, numberOfBugs);
         Bind(recharge, batteryLevel);
+        Bind(idle, iddleConsideration);
         
     
         // ==========================================
@@ -109,8 +115,13 @@ class BT_Exterminate : BehaviourTree
             
       ); // sequence ends here 
    } // on construction ends here
-   
-   // TODO caldria un OnAbort que deshabiliti Arrive i la rotació constant.
+
+   public override void OnAbort()
+   {
+      // Arrive being an ACTION has its own OnAbort method.
+      GetComponent<MB_ConstantRotation>().enabled = false;
+      GetComponent<LineRenderer>().enabled = false;
+   }
 }
 
 class BT_Recharge : BehaviourTree
@@ -137,6 +148,30 @@ class BT_Recharge : BehaviourTree
          // and stop pulsating
          new ACTION_DisableScript<Pulsate>()
       );
-      // TODO caldria un OnAbort per parar de pulsar
    }
+   public override void OnAbort()
+   {
+      GetComponent<Pulsate>().enabled = false;
+   }
+}
+
+class BT_IdleMode : BehaviourTree
+{
+   public override void OnConstruction()
+   {
+      root = new Sequence(
+         new LambdaAction(() =>
+         {
+            blackboard.Put("isIdle", true);
+            return Status.SUCCEEDED;
+         }),
+         new ACTION_RunForever()
+      );
+   }
+
+   public override void OnAbort()
+   {
+      blackboard.Put("isIdle", false);
+   }
+   
 }
