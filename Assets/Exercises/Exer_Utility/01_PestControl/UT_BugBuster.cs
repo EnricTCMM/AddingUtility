@@ -12,10 +12,7 @@ public class UT_BugBuster : UtilityActionSet
         // ==========================================
         // 1. ACTION INSTANTIATION & NAMING
         // ==========================================
-        /* Instantiate actions and (optionally) set a proper name
-           Action sleep = ...
-           sleep.Name = "";
-        */
+        
         
         Action exterminate = new BT_Exterminate();
         exterminate.Name = "Exterminate";
@@ -28,23 +25,15 @@ public class UT_BugBuster : UtilityActionSet
         // 2. CONSIDERATIONS & SCORERS
         // ==========================================
         
-        /* --For each action create its considerations.
-        
-           // --- SLEEP (mention properties it depends on)
-           considerationOne = new Consideration("BlackboardKey", Curves.Linear, "ConsiderationName")
-           considerationTwo = new Consideration("AnotherKey", Curves.InvertedExponential(3f), "AnotherConsiderationName")
-           ...
-           --if an action has more than a consideration, create a scorer and add the considerations to the scorer
-           Scorer myActionScorer = new Scorer("MyActionScorer", AggregationPolicy.ADJUSTED_MULTIPLY);
-           myActionScorer.AddConsiderations(considerationOne, considerationTwo, ...)
-            
-        */
         
         // --- EXTERMINATE
         Consideration numberOfBugs = new Consideration("pestLevel", Curves.MILD_LOGARITHMIC, "Pest Level");
+        Consideration batteryLevelForExtermination = new Consideration("battery", Curves.MEDIUM_LOGARITHMIC, "Battery Level for Extermination");
+        Scorer exterminateScorer = new Scorer("exterminate scorer", AggregationPolicy.MULTIPLY, batteryLevelForExtermination, numberOfBugs);
         
         // --- RECHARGE
-        Consideration batteryLevel = new Consideration("battery", Curves.INVERTED_MEDIUM_SIGMOID, "Battery Level");
+        //Consideration batteryLevel = new Consideration("battery", Curves.INVERTED_MEDIUM_SIGMOID, "Battery Level"); // part A
+        Consideration batteryLevel = new Consideration("battery", Curves.InvertedSigmoid(24, 0.2f), "Battery Level"); // part C
         
         
         // --- IDLE MODE
@@ -53,13 +42,10 @@ public class UT_BugBuster : UtilityActionSet
         // =============================================
         // 3. BINDING ACTIONS TO CONSIDERATIONS/SCORERS
         // =============================================
-        /* bind each action to its consideration or scorer with Bind(action, consideration/scorer)
-           Bind(walk, walkConsideration)
-           Bind(sleep, sleepScorer);
-           ...
-        */
+        
     
-        Bind(exterminate, numberOfBugs);
+        // Bind(exterminate, numberOfBugs); // part A
+        Bind(exterminate, exterminateScorer); // part B & C
         Bind(recharge, batteryLevel);
         Bind(idle, iddleConsideration);
         
@@ -67,11 +53,7 @@ public class UT_BugBuster : UtilityActionSet
         // ==========================================
         // 4. INERTIA SETUP
         // ==========================================
-        /* for each action set its appropiate inertia with SetInertia(action, inertiaLevel)
-           SetInertia(walk, 0);
-           SetInertia(sleep, 0.3);
-           ...
-        */
+       
         SetInertia(recharge, 0.5f);
         
     } // OnConstruction ends here
