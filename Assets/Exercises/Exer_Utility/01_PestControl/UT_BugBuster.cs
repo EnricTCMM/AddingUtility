@@ -54,7 +54,7 @@ public class UT_BugBuster : UtilityActionSet
         // 4. INERTIA SETUP
         // ==========================================
        
-        SetInertia(recharge, 0.5f);
+        SetInertia(recharge, 0.8f);
         
     } // OnConstruction ends here
     

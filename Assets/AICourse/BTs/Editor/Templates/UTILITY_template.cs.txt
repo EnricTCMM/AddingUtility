@@ -23,8 +23,8 @@ public class #SCRIPTNAME# : UtilityActionSet
         /* --For each action create its considerations.
         
            // --- SLEEP (mention properties it depends on)
-           considerationOne = new Consideration("BlackboardKey", Curves.Linear, "ConsiderationName")
-           considerationTwo = new Consideration("AnotherKey", Curves.InvertedExponential(3f), "AnotherConsiderationName")
+           Consideration considerationOne = new Consideration("BlackboardKey", Curves.Linear, "ConsiderationName")
+           Consideration considerationTwo = new Consideration("AnotherKey", Curves.InvertedExponential(3f), "AnotherConsiderationName")
            ...
            --if an action has more than a consideration, create a scorer and add the considerations to the scorer
            Scorer myActionScorer = new Scorer("MyActionScorer", AggregationPolicy.ADJUSTED_MULTIPLY);
@@ -45,18 +45,17 @@ public class #SCRIPTNAME# : UtilityActionSet
         // ==========================================
         // 4. INERTIA SETUP
         // ==========================================
-        /* for each action set its appropiate inertia with SetInertia(action, inertiaLevel)
-           SetInertia(walk, 0);
+        /* for each action that requiers it, set its appropiate inertia with SetInertia(action, inertiaLevel)
            SetInertia(sleep, 0.3);
            ...
         */
         
     } // OnConstruction ends here
     
-    // ACTION DEFINITION HERE
+    // (OPTIONAL) ACTION DEFINITION HERE
     // Actions defined here do not name-collide with actions defined elsewhere
     
 } // UtilityActionSet ends here
 
-// ACTION DEFINITION HERE 
+//  (OPTIONAL) ACTION DEFINITION HERE 
 // Actions defined here may name-collide with actions defined elsewhere 
