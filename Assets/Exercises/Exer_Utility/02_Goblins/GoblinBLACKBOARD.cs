@@ -22,16 +22,19 @@ public class GoblinBLACKBOARD : DynamicBlackboard
     public float hungerReductionPerUnit = 25;
     [HideInInspector]public GameObject theFood;
     public float eatingTime = 3f;
+    [HideInInspector] public int foodConsumed = 0;
     [HideInInspector] public string onFoodEaten = "OnFoodEaten";
 
     [Header("Sleeping")]
     public float fatigueRecoveryRate = 5f;
+    [HideInInspector] public float timeSpentSleeping = 0;
     public GameObject myBed;
     
     [Header("Stealing")]
     public string stealableTag = "STEALABLE";
     public float greedReductionPerUnit = 25;
     [HideInInspector]public GameObject theStolenThing;
+    [HideInInspector] public int itemsStolen = 0;
     public GameObject myStash;
     [HideInInspector]public string onItemStolen = "OnItemStolen";
     
@@ -52,15 +55,18 @@ public class GoblinBLACKBOARD : DynamicBlackboard
     public void OnItemStolen()
     {
         greed = Mathf.Max(0f, greed - greedReductionPerUnit);
+        itemsStolen++;
     }
 
     public void OnFoodEaten()
     {
         hunger = Mathf.Max(0f, hunger - hungerReductionPerUnit);
+        foodConsumed++;
     }
 
     public void SleepABit()
     {
         fatigue = Mathf.Max(0f, fatigue - fatigueRecoveryRate * Time.deltaTime);
+        timeSpentSleeping += Time.deltaTime;
     }
 }

@@ -9,6 +9,6 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f24a8b25804b9f44e86f4a8414256d3a, type: 3}
-  m_Name: UT_GoblinLazy
-  m_EditorClassIdentifier: Assembly-CSharp::UT_GoblinLazy
+  m_Script: {fileID: 11500000, guid: b21f6012ea45eba469d13f08b6d98996, type: 3}
+  m_Name: UT_GoblinGreedy
+  m_EditorClassIdentifier: Assembly-CSharp::UT_GoblinGreedy

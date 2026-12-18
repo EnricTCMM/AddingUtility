@@ -54,11 +54,12 @@ public class GoblinActions
             Sequence mainSeq = new Sequence(
                 new ACTION_FindInstanceWithinRadius("1000", "stealableTag", "theStolenThing", "TAKEN"),
                 new ACTION_Arrive("theStolenThing"),
-                new ACTION_Take("theStolenThing"),
-                new ACTION_Deactivate("theStolenThing"),
+                //new ACTION_Take("theStolenThing"),
+                //new ACTION_Deactivate("theStolenThing"),
                 new ACTION_Arrive("myStash"),
-                new ACTION_Drop("theStolenThing"),
-                new ACTION_Activate("theStolenThing"),
+                //new ACTION_Drop("theStolenThing"),
+                //new ACTION_Activate("theStolenThing"),
+                new ACTION_Destroy("theStolenThing"),
                 new ACTION_SendMessage("onItemStolen")
             );
 

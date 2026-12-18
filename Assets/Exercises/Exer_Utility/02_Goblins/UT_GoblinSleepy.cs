@@ -2,8 +2,8 @@ using UnityEngine;
 using Utility;
 using BTs;
 
-[CreateAssetMenu(fileName = "UT_GoblinLazy", menuName = "Utility/UT_GoblinLazy", order = 1)]
-public class UT_GoblinLazy : UtilityActionSet
+[CreateAssetMenu(fileName = "UT_GoblinSleepy", menuName = "Utility/UT_GoblinSleepy", order = 1)]
+public class UT_GoblinSleepy : UtilityActionSet
 {
     public override void OnConstruction()
     {
