@@ -21,8 +21,8 @@ public class GoblinBLACKBOARD : DynamicBlackboard
     public string edibleTag = "EDIBLE";
     public float hungerReductionPerUnit = 25;
     [HideInInspector]public GameObject theFood;
-    public float eatingTime = 3f;
     [HideInInspector] public int foodConsumed = 0;
+    public GameObject myBowl;
     [HideInInspector] public string onFoodEaten = "OnFoodEaten";
 
     [Header("Sleeping")]
@@ -35,7 +35,7 @@ public class GoblinBLACKBOARD : DynamicBlackboard
     public float greedReductionPerUnit = 25;
     [HideInInspector]public GameObject theStolenThing;
     [HideInInspector] public int itemsStolen = 0;
-    public GameObject myStash;
+    public GameObject mySafe;
     [HideInInspector]public string onItemStolen = "OnItemStolen";
     
 

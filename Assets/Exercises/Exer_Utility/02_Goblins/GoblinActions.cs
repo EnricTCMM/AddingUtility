@@ -13,11 +13,13 @@ public class GoblinActions
                     "TAKEN"), // sync version, changes tag
                 // go there
                 new ACTION_Arrive("theFood"),
-                // the food disappears
                 new ACTION_Destroy("theFood"),
+                // the food disappears
+                // new ACTION_Destroy("theFood"),
                 // it takes some time to eat
-                new ACTION_WaitForSeconds("eatingTime"),
+                // new ACTION_WaitForSeconds("eatingTime"),
                 // and now the food has its effect
+                new ACTION_Arrive("myBowl"),
                 new ACTION_SendMessage("onFoodEaten") // a lambda action could have had the same effect
             );
             root = mainSeq;
@@ -56,7 +58,7 @@ public class GoblinActions
                 new ACTION_Arrive("theStolenThing"),
                 //new ACTION_Take("theStolenThing"),
                 //new ACTION_Deactivate("theStolenThing"),
-                new ACTION_Arrive("myStash"),
+                new ACTION_Arrive("mySafe"),
                 //new ACTION_Drop("theStolenThing"),
                 //new ACTION_Activate("theStolenThing"),
                 new ACTION_Destroy("theStolenThing"),

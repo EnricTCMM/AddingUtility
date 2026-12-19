@@ -1,16 +1,16 @@
 fileFormatVersion: 2
-guid: 8a75117413307e04b8284eec41919750
+guid: c1ad8b6d13069d04db3bfc5880d37053
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 2292345036446822138
-    second: TheBeds_0
+      213: 7467533663815219810
+    second: cells_3_0
   - first:
-      213: -4266259861595472346
-    second: TheBeds_1
+      213: -7982323553064539756
+    second: cells_3_1
   - first:
-      213: 1196647142071404380
-    second: TheBeds_2
+      213: -1708560533175690581
+    second: cells_3_2
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -119,67 +119,67 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: TheBeds_0
+      name: cells_3_0
       rect:
         serializedVersion: 2
-        x: 144
-        y: 143
-        width: 677
-        height: 1369
+        x: 25
+        y: 113
+        width: 472
+        height: 401
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: afeea005aab00df10800000000000000
-      internalID: 2292345036446822138
+      spriteID: 26a3af37d4202a760800000000000000
+      internalID: 7467533663815219810
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: TheBeds_1
+      name: cells_3_1
       rect:
         serializedVersion: 2
-        x: 1003
-        y: 143
-        width: 681
-        height: 1369
+        x: 539
+        y: 113
+        width: 473
+        height: 398
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 62e381e62433bc4c0800000000000000
-      internalID: -4266259861595472346
+      spriteID: 499aa594507193190800000000000000
+      internalID: -7982323553064539756
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: TheBeds_2
+      name: cells_3_2
       rect:
         serializedVersion: 2
-        x: 1852
-        y: 143
-        width: 700
-        height: 1189
+        x: 1052
+        y: 113
+        width: 473
+        height: 400
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: c5707a05c385b9010800000000000000
-      internalID: 1196647142071404380
+      spriteID: baa9fc65f39f948e0800000000000000
+      internalID: -1708560533175690581
       vertices: []
       indices: 
       edges: []
@@ -188,7 +188,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 90f21839ba4b0dc4fbeed614d975430b
     internalID: 0
     vertices: []
     indices: 
@@ -198,9 +198,9 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      TheBeds_0: 2292345036446822138
-      TheBeds_1: -4266259861595472346
-      TheBeds_2: 1196647142071404380
+      cells_3_0: 7467533663815219810
+      cells_3_1: -7982323553064539756
+      cells_3_2: -1708560533175690581
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

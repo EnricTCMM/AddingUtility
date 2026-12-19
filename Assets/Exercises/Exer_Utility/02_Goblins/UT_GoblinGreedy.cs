@@ -25,13 +25,16 @@ public class UT_GoblinGreedy : UtilityActionSet
         // ==========================================
 
 
-        // --- SLEEP (depends on fatigue)
+        // --- SLEEP (depends on fatigue and greed. Greedy goblins are less prone to sleeping)
         Consideration fatigueConsideration =
             new Consideration("fatigue", Curves.MEDIUM_EXPONENTIAL, "Fatigue consideration");
+        Consideration greedForSleepConsideration = 
+            new Consideration("greed", Curves.INVERTED_MILD_EXPONENTIAL, "Greed for Sleep Consideration");
+        Scorer sleepScorer = new Scorer("Sleep scorer", AggregationPolicy.MULTIPLY, fatigueConsideration, greedForSleepConsideration);
         // --- EAT (depends on hunger)
         Consideration hungerConsideration =
             new Consideration("hunger", Curves.MEDIUM_EXPONENTIAL, "hunger consideration");
-        // --- STEAL (depends on greed and hunger -hungry goblins are less prone to stealing-)
+        // --- STEAL (depends on greed)
         Consideration greedConsideration =
             new Consideration("greed", Curves.MILD_LOGARITHMIC, "greed consideration");
        
@@ -41,7 +44,7 @@ public class UT_GoblinGreedy : UtilityActionSet
         // =============================================
 
 
-        Bind(sleep, fatigueConsideration);
+        Bind(sleep, sleepScorer);
         Bind(eat, hungerConsideration);
         Bind(steal, greedConsideration);
 
