@@ -28,16 +28,23 @@ public class UT_GoblinSleepy : UtilityActionSet
         // --- SLEEP (depends on fatigue)
         Consideration fatigueConsideration =
             new Consideration("fatigue", Curves.MILD_LOGARITHMIC, "Fatigue consideration");
-        // --- EAT (depends on hunger)
+        
+        // --- EAT (depends on hunger and on food availability)
         Consideration hungerConsideration =
             new Consideration("hunger", Curves.MEDIUM_EXPONENTIAL, "hunger consideration");
-        // --- STEAL (depends on greed and sleep -sleepy goblins are less prone to stealing-)
+        Consideration foodAvailableConsideration = 
+            new Consideration("foodAvailable", Curves.Linear, "food available consideration");
+        Scorer eatScorer = new Scorer("Eat scorer", AggregationPolicy.MULTIPLY, hungerConsideration, foodAvailableConsideration);
+        
+        // --- STEAL (depends on greed, treasure availability and sleep -sleepy goblins are less prone to stealing-)
         Consideration greedConsideration =
             new Consideration("greed", Curves.MEDIUM_EXPONENTIAL, "greed consideration");
         Consideration fatigueForStealConsideration = 
             new Consideration("fatigue", Curves.INVERTED_MILD_EXPONENTIAL);
-        Scorer scorerSteal = new Scorer("Scorer Steal", AggregationPolicy.MULTIPLY, greedConsideration,
-            fatigueForStealConsideration);
+        Consideration treasureAvailableConsideration = 
+            new Consideration("treasureAvailable", Curves.Linear, "treasure available consideration");
+        Scorer stealScorer = new Scorer("Scorer Steal", AggregationPolicy.MULTIPLY, greedConsideration,
+            fatigueForStealConsideration, treasureAvailableConsideration);
 
         // =============================================
         // 3. BINDING ACTIONS TO CONSIDERATIONS/SCORERS
@@ -45,8 +52,8 @@ public class UT_GoblinSleepy : UtilityActionSet
 
 
         Bind(sleep, fatigueConsideration);
-        Bind(eat, hungerConsideration);
-        Bind(steal, scorerSteal);
+        Bind(eat, eatScorer);
+        Bind(steal, stealScorer);
 
 
         // ==========================================

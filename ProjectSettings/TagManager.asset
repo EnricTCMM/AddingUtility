@@ -40,9 +40,6 @@ TagManager:
   - COHESIVE
   - CABBAGE
   - BUG
-  - EDIBLE
-  - STEALABLE
-  - TAKEN
   layers:
   - Default
   - TransparentFX

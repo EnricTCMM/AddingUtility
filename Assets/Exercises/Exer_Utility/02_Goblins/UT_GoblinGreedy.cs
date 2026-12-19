@@ -31,13 +31,20 @@ public class UT_GoblinGreedy : UtilityActionSet
         Consideration greedForSleepConsideration = 
             new Consideration("greed", Curves.INVERTED_MILD_EXPONENTIAL, "Greed for Sleep Consideration");
         Scorer sleepScorer = new Scorer("Sleep scorer", AggregationPolicy.MULTIPLY, fatigueConsideration, greedForSleepConsideration);
-        // --- EAT (depends on hunger)
+        
+        // --- EAT (depends on hunger but also on food availability)
         Consideration hungerConsideration =
             new Consideration("hunger", Curves.MEDIUM_EXPONENTIAL, "hunger consideration");
-        // --- STEAL (depends on greed)
+        Consideration foodAvailableConsideration = 
+            new Consideration("foodAvailable", Curves.Linear, "food available consideration");
+        Scorer eatScorer = new Scorer("Eat scorer", AggregationPolicy.MULTIPLY, hungerConsideration, foodAvailableConsideration);
+        
+        // --- STEAL (depends on greed but also treaseure availability)
         Consideration greedConsideration =
             new Consideration("greed", Curves.MILD_LOGARITHMIC, "greed consideration");
-       
+        Consideration treasureAvailableConsideration = 
+            new Consideration("treasureAvailable", Curves.Linear, "treasure available consideration");
+        Scorer stealScorer = new Scorer("Steal scorer", AggregationPolicy.MULTIPLY, greedConsideration, treasureAvailableConsideration);
 
         // =============================================
         // 3. BINDING ACTIONS TO CONSIDERATIONS/SCORERS
@@ -45,8 +52,8 @@ public class UT_GoblinGreedy : UtilityActionSet
 
 
         Bind(sleep, sleepScorer);
-        Bind(eat, hungerConsideration);
-        Bind(steal, greedConsideration);
+        Bind(eat, eatScorer);
+        Bind(steal, stealScorer);
 
 
         // ==========================================
