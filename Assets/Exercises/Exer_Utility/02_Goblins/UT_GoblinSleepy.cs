@@ -36,7 +36,7 @@ public class UT_GoblinSleepy : UtilityActionSet
             new Consideration("foodAvailable", Curves.Linear, "food available consideration");
         Scorer eatScorer = new Scorer("Eat scorer", AggregationPolicy.MULTIPLY, hungerConsideration, foodAvailableConsideration);
         
-        // --- STEAL (depends on greed, treasure availability and sleep -sleepy goblins are less prone to stealing-)
+        // --- STEAL (depends on greed, treasure availability and fatigue -sleepy goblins are less prone to stealing-)
         Consideration greedConsideration =
             new Consideration("greed", Curves.MEDIUM_EXPONENTIAL, "greed consideration");
         Consideration fatigueForStealConsideration = 

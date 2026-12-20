@@ -39,7 +39,7 @@ public class UT_GoblinGreedy : UtilityActionSet
             new Consideration("foodAvailable", Curves.Linear, "food available consideration");
         Scorer eatScorer = new Scorer("Eat scorer", AggregationPolicy.MULTIPLY, hungerConsideration, foodAvailableConsideration);
         
-        // --- STEAL (depends on greed but also treaseure availability)
+        // --- STEAL (depends on greed but also treasure availability)
         Consideration greedConsideration =
             new Consideration("greed", Curves.MILD_LOGARITHMIC, "greed consideration");
         Consideration treasureAvailableConsideration = 
