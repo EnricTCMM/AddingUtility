@@ -60,7 +60,7 @@ namespace Utility
             {
                 float result = logistic(x);
 
-                // (!!!) "pure" sigmoids do no go from 0 to 1...
+                // (!!!) "pure" sigmoids do not go from 0 to 1...
                 // Min-max rescaling:
                 // Maps the original sigmoid output to [0, 1],
                 // ensuring that f(0) = 0 and f(1) = 1.

@@ -7509,6 +7509,14 @@ PrefabInstance:
       value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 797440412441597669, guid: bdc87ad71272daf47b0984cf5d31d446, type: 3}
+      propertyPath: m_margin.x
+      value: 6.096014
+      objectReference: {fileID: 0}
+    - target: {fileID: 797440412441597669, guid: bdc87ad71272daf47b0984cf5d31d446, type: 3}
+      propertyPath: m_margin.z
+      value: 0.74262047
+      objectReference: {fileID: 0}
+    - target: {fileID: 797440412441597669, guid: bdc87ad71272daf47b0984cf5d31d446, type: 3}
       propertyPath: m_fontStyle
       value: 1
       objectReference: {fileID: 0}
@@ -7598,11 +7606,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5624582020673062915, guid: bdc87ad71272daf47b0984cf5d31d446, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -5.5
+      value: -8.5
       objectReference: {fileID: 0}
     - target: {fileID: 5624582020673062915, guid: bdc87ad71272daf47b0984cf5d31d446, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 4.4
+      value: 7.1
       objectReference: {fileID: 0}
     - target: {fileID: 5624582020673062915, guid: bdc87ad71272daf47b0984cf5d31d446, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x

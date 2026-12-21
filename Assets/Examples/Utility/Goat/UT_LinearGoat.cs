@@ -10,10 +10,10 @@ public class UT_LinearGoat : UtilityActionSet
         // ==========================================
         // 1. ACTION INSTANTIATION 
         // ==========================================
-        Action eat = ScriptableObject.CreateInstance<BT_Eat>();
-        Action sleep = new ACTION_Sleep();
-        Action evade = new ACTION_Evade("predator");
-        Action wander = ScriptableObject.CreateInstance<BT_GoatConstrainedWander>();
+        Action eat = ScriptableObject.CreateInstance<GoatActions.BT_Eat>();
+        Action sleep = new GoatActions.ACTION_Sleep();
+        Action evade = new GoatActions.ACTION_Evade("predator");
+        Action wander = ScriptableObject.CreateInstance<GoatActions.BT_GoatConstrainedWander>();
         eat.Name = "Eat";
         wander.Name = "Wander";
 
@@ -54,15 +54,8 @@ public class UT_LinearGoat : UtilityActionSet
         // ==========================================
         // 4. INERTIA SETUP
         // ==========================================
-        // SetInertia(eat, 0.10f); // commitment to eating is quite high 
-        // SetInertia(sleep, 0.2f); // sleep has a considerable inertia
-        // fleeing has no inertia
-        // wandering has no inertia
+        
     } // OnConstruction ends here
-
-    // ACTION DEFINITION HERE
-    // Actions defined here do not name-collide with actions defined elsewhere
+    
 } // UtilityActionSet ends here
 
-// ACTION DEFINITION HERE 
-// Actions defined here may name-collide with actions defined elsewhere 
