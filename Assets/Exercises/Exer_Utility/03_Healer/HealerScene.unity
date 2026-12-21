@@ -325,6 +325,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1375470163}
     m_Modifications:
+    - target: {fileID: 249242196309428219, guid: 5cddfb4fcde034a4ab3cc7d27bcfaaaa, type: 3}
+      propertyPath: m_text
+      value: Distance to Stone
+      objectReference: {fileID: 0}
     - target: {fileID: 360085756854814303, guid: 5cddfb4fcde034a4ab3cc7d27bcfaaaa, type: 3}
       propertyPath: m_Name
       value: DistanceToStoneBar
@@ -408,6 +412,18 @@ PrefabInstance:
     - target: {fileID: 667388130546270692, guid: 5cddfb4fcde034a4ab3cc7d27bcfaaaa, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7580947527454657426, guid: 5cddfb4fcde034a4ab3cc7d27bcfaaaa, type: 3}
+      propertyPath: m_Color.b
+      value: 0.8396226
+      objectReference: {fileID: 0}
+    - target: {fileID: 7580947527454657426, guid: 5cddfb4fcde034a4ab3cc7d27bcfaaaa, type: 3}
+      propertyPath: m_Color.g
+      value: 0.5980331
+      objectReference: {fileID: 0}
+    - target: {fileID: 7580947527454657426, guid: 5cddfb4fcde034a4ab3cc7d27bcfaaaa, type: 3}
+      propertyPath: m_Color.r
+      value: 0.60622257
       objectReference: {fileID: 0}
     - target: {fileID: 9122070591909437825, guid: 5cddfb4fcde034a4ab3cc7d27bcfaaaa, type: 3}
       propertyPath: m_AnchorMax.y
@@ -621,11 +637,33 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!114 &447524094 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8642934212906036004, guid: 5cddfb4fcde034a4ab3cc7d27bcfaaaa, type: 3}
+  m_PrefabInstance: {fileID: 1018378765}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a6c7f0b8c8040938d0286ebce1e8062, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StatBar
 --- !u!224 &512198464 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 667388130546270692, guid: 5cddfb4fcde034a4ab3cc7d27bcfaaaa, type: 3}
   m_PrefabInstance: {fileID: 311761479}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &541432405 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8642934212906036004, guid: 5cddfb4fcde034a4ab3cc7d27bcfaaaa, type: 3}
+  m_PrefabInstance: {fileID: 1701990745}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a6c7f0b8c8040938d0286ebce1e8062, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StatBar
 --- !u!1 &566842983
 GameObject:
   m_ObjectHideFlags: 0
@@ -883,7 +921,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BlackboardStatTracker
   blackboard: {fileID: 0}
-  statsToTrack: []
+  statsToTrack:
+  - blackboardKey: groupHealth
+    uiBar: {fileID: 1786706438}
+  - blackboardKey: selfHealth
+    uiBar: {fileID: 447524094}
+  - blackboardKey: mana
+    uiBar: {fileID: 541432405}
+  - blackboardKey: distanceToNearestStone
+    uiBar: {fileID: 1711801207}
   textsToTrack: []
 --- !u!114 &747943613
 MonoBehaviour:
@@ -911,10 +957,12 @@ MonoBehaviour:
   distanceToNearestStone: 20
   stonesCollected: 0
   prayUtility: 0.1
-  mostInjuredSoldier: {fileID: 0}
-  manaCrystal: {fileID: 0}
-  altar: {fileID: 0}
+  sensorInterval: 0.4
+  army: {fileID: 1020032952}
+  manaCrystal: {fileID: 1742587108}
+  altar: {fileID: 752138725}
   nearestStone: {fileID: 0}
+  mostInjuredSoldier: {fileID: 0}
 --- !u!212 &747943614
 SpriteRenderer:
   serializedVersion: 2
@@ -1173,6 +1221,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1375470163}
     m_Modifications:
+    - target: {fileID: 249242196309428219, guid: 5cddfb4fcde034a4ab3cc7d27bcfaaaa, type: 3}
+      propertyPath: m_text
+      value: Self Health
+      objectReference: {fileID: 0}
     - target: {fileID: 360085756854814303, guid: 5cddfb4fcde034a4ab3cc7d27bcfaaaa, type: 3}
       propertyPath: m_Name
       value: SelfHealthBar
@@ -1256,6 +1308,18 @@ PrefabInstance:
     - target: {fileID: 667388130546270692, guid: 5cddfb4fcde034a4ab3cc7d27bcfaaaa, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7580947527454657426, guid: 5cddfb4fcde034a4ab3cc7d27bcfaaaa, type: 3}
+      propertyPath: m_Color.b
+      value: 0.8396226
+      objectReference: {fileID: 0}
+    - target: {fileID: 7580947527454657426, guid: 5cddfb4fcde034a4ab3cc7d27bcfaaaa, type: 3}
+      propertyPath: m_Color.g
+      value: 0.5980331
+      objectReference: {fileID: 0}
+    - target: {fileID: 7580947527454657426, guid: 5cddfb4fcde034a4ab3cc7d27bcfaaaa, type: 3}
+      propertyPath: m_Color.r
+      value: 0.60622257
       objectReference: {fileID: 0}
     - target: {fileID: 9122070591909437825, guid: 5cddfb4fcde034a4ab3cc7d27bcfaaaa, type: 3}
       propertyPath: m_AnchorMax.y
@@ -1679,6 +1743,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1375470163}
     m_Modifications:
+    - target: {fileID: 249242196309428219, guid: 5cddfb4fcde034a4ab3cc7d27bcfaaaa, type: 3}
+      propertyPath: m_text
+      value: Mana
+      objectReference: {fileID: 0}
     - target: {fileID: 360085756854814303, guid: 5cddfb4fcde034a4ab3cc7d27bcfaaaa, type: 3}
       propertyPath: m_Name
       value: ManaBar
@@ -1763,6 +1831,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7580947527454657426, guid: 5cddfb4fcde034a4ab3cc7d27bcfaaaa, type: 3}
+      propertyPath: m_Color.b
+      value: 0.8396226
+      objectReference: {fileID: 0}
+    - target: {fileID: 7580947527454657426, guid: 5cddfb4fcde034a4ab3cc7d27bcfaaaa, type: 3}
+      propertyPath: m_Color.g
+      value: 0.5980331
+      objectReference: {fileID: 0}
+    - target: {fileID: 7580947527454657426, guid: 5cddfb4fcde034a4ab3cc7d27bcfaaaa, type: 3}
+      propertyPath: m_Color.r
+      value: 0.60622257
+      objectReference: {fileID: 0}
     - target: {fileID: 9122070591909437825, guid: 5cddfb4fcde034a4ab3cc7d27bcfaaaa, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -1772,6 +1852,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 5cddfb4fcde034a4ab3cc7d27bcfaaaa, type: 3}
+--- !u!114 &1711801207 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8642934212906036004, guid: 5cddfb4fcde034a4ab3cc7d27bcfaaaa, type: 3}
+  m_PrefabInstance: {fileID: 311761479}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a6c7f0b8c8040938d0286ebce1e8062, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StatBar
 --- !u!1 &1742587108
 GameObject:
   m_ObjectHideFlags: 0
@@ -1868,6 +1959,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4357414688054663770, guid: f3ca497e0e7ffe144ba17a06ec91f4f4, type: 3}
   m_PrefabInstance: {fileID: 581657026}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1786706438 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8642934212906036004, guid: 5cddfb4fcde034a4ab3cc7d27bcfaaaa, type: 3}
+  m_PrefabInstance: {fileID: 2031398869}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a6c7f0b8c8040938d0286ebce1e8062, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StatBar
 --- !u!4 &1880395694 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4357414688054663770, guid: f3ca497e0e7ffe144ba17a06ec91f4f4, type: 3}
@@ -1886,6 +1988,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1375470163}
     m_Modifications:
+    - target: {fileID: 249242196309428219, guid: 5cddfb4fcde034a4ab3cc7d27bcfaaaa, type: 3}
+      propertyPath: m_text
+      value: Group Health
+      objectReference: {fileID: 0}
     - target: {fileID: 360085756854814303, guid: 5cddfb4fcde034a4ab3cc7d27bcfaaaa, type: 3}
       propertyPath: m_Name
       value: GroupHealthBar
@@ -1969,6 +2075,18 @@ PrefabInstance:
     - target: {fileID: 667388130546270692, guid: 5cddfb4fcde034a4ab3cc7d27bcfaaaa, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7580947527454657426, guid: 5cddfb4fcde034a4ab3cc7d27bcfaaaa, type: 3}
+      propertyPath: m_Color.b
+      value: 0.8396226
+      objectReference: {fileID: 0}
+    - target: {fileID: 7580947527454657426, guid: 5cddfb4fcde034a4ab3cc7d27bcfaaaa, type: 3}
+      propertyPath: m_Color.g
+      value: 0.5980331
+      objectReference: {fileID: 0}
+    - target: {fileID: 7580947527454657426, guid: 5cddfb4fcde034a4ab3cc7d27bcfaaaa, type: 3}
+      propertyPath: m_Color.r
+      value: 0.60622257
       objectReference: {fileID: 0}
     - target: {fileID: 9122070591909437825, guid: 5cddfb4fcde034a4ab3cc7d27bcfaaaa, type: 3}
       propertyPath: m_AnchorMax.y

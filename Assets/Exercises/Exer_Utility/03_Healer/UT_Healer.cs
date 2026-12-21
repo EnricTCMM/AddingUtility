@@ -26,43 +26,55 @@ public class UT_Healer : UtilityActionSet
         // ==========================================
         // 2. CONSIDERATIONS & SCORERS
         // ==========================================
-
-        /* --For each action create its considerations.
-
-           // --- SLEEP (mention properties it depends on)
-           Consideration considerationOne = new Consideration("BlackboardKey", Curves.Linear, "ConsiderationName")
-           Consideration considerationTwo = new Consideration("AnotherKey", Curves.InvertedExponential(3f), "AnotherConsiderationName")
-           ...
-           --if an action has more than a consideration, create a scorer and add the considerations to the scorer
-           Scorer myActionScorer = new Scorer("MyActionScorer", AggregationPolicy.ADJUSTED_MULTIPLY);
-           myActionScorer.AddConsiderations(considerationOne, considerationTwo, ...)
-
-        */
-
+        
+        
+        // --- HEAL SOLDIER (depends on group health plus a veto: cannot heal if mana is not enough )
+        Consideration groupHealthConsideration = new Consideration("groupHealth", Curves.INVERTED_MILD_EXPONENTIAL, "Group Health Consideration");
+        Consideration canHealSoldierConsideration = new Consideration("canHealSoldier", Curves.Linear, "Can Heal Soldier Consideration");
+        Scorer healSoldierScorer = new Scorer("Heal Soldier Scorer", AggregationPolicy.MULTIPLY, groupHealthConsideration, canHealSoldierConsideration);
+        
+        // --- HEAL YOURSELF (depends on selfHealth plus a veto: cannot heal if mana is not enough)
+        Consideration selfHealthConsideration = new Consideration("selfHealth", Curves.INVERTED_MILD_EXPONENTIAL, "Self Health Consideration");
+        Consideration canHealYourselfConsideration = new Consideration("canHealSelf", Curves.Linear, "Can Heal Yourself Consideration");
+        Scorer healYourselfScorer = new Scorer("Heal Yourself Scorer", AggregationPolicy.MULTIPLY, selfHealthConsideration, canHealYourselfConsideration);
+        
+        // --- ABSORB MANA (depends on mana)
+        Consideration manaConsideration = new Consideration("mana", Curves.INVERTED_MEDIUM_EXPONENTIAL, "Mana Consideration");
+        
+        // --- COLLECT STONE (depends on distance to nearest stone)
+        // Maxium utility is 0.3 no matter how near the stone may be
+        Consideration distanceToNearestStoneConsideration = new Consideration("distanceToNearestStone",
+            (t) =>
+            {
+                return Mathf.Max(0.3f, Curves.INVERTED_MEDIUM_LOGARITHMIC(t));
+            } ,
+            "Distance to Nearest Stone Consideration");
+        
+        // --- PRAY (fallback action. Depend on constant value in prayUtility)
+        Consideration prayConsideration = new Consideration("prayUtility", Curves.Linear, "Pray Consideration");
+        
         // =============================================
         // 3. BINDING ACTIONS TO CONSIDERATIONS/SCORERS
         // =============================================
-        /* bind each action to its consideration or scorer with Bind(action, consideration/scorer)
-           Bind(walk, walkConsideration)
-           Bind(sleep, sleepScorer);
-           ...
-        */
+     
+        Bind(healSoldier, healSoldierScorer);
+        Bind(healYourSelf, healYourselfScorer);
+        Bind(absorbMana, manaConsideration);
+        Bind(collectSone, distanceToNearestStoneConsideration);
+        Bind(pray, prayConsideration);
 
 
         // ==========================================
         // 4. INERTIA SETUP
         // ==========================================
-        /* for each action that requiers it, set its appropiate inertia with SetInertia(action, inertiaLevel)
-           SetInertia(sleep, 0.3);
-           ...
-        */
+
+        SetInertia(healSoldier, 0.3f);
+        SetInertia(healYourSelf, 0.4f);
+        SetInertia(absorbMana, 0.5f);  // too high? mana absorption not interrupted even if badly injured soldier
+        
 
     } // OnConstruction ends here
     
-    // (OPTIONAL) ACTION DEFINITION HERE
-    // Actions defined here do not name-collide with actions defined elsewhere
+    
     
 } // UtilityActionSet ends here
-
-//  (OPTIONAL) ACTION DEFINITION HERE 
-// Actions defined here may name-collide with actions defined elsewhere 

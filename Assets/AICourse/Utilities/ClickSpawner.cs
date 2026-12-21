@@ -5,7 +5,8 @@ public class ClickSpawner : MonoBehaviour
     public enum MouseButton
     {
         Left = 0,
-        Right = 1
+        Right = 1,
+        Center = 2
     }
 
     [Header("Spawn Settings")]

@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 314b7dc51ce9c9d4a92580c9c7a7ec74
+guid: d711077dd16ba444689f40893969406a
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -458185587419916677
-    second: Wolf_0
+      213: -3415645664408965115
+    second: llop_22_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Wolf_0
+      name: llop_22_0
       rect:
         serializedVersion: 2
-        x: 10
-        y: 4
-        width: 1002
-        height: 408
+        x: 0
+        y: 0
+        width: 1446
+        height: 597
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b76d1a4c2a234a9f0800000000000000
-      internalID: -458185587419916677
+      spriteID: 500fc467d503990d0800000000000000
+      internalID: -3415645664408965115
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Wolf_0: -458185587419916677
+      llop_22_0: -3415645664408965115
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

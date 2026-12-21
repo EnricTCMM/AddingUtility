@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 17634793f4676954f97e7d7cf065b2a2
+guid: 5da4e6ccf6afcae4abbe5feef21efd9f
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -4802990570011083647
-    second: Goat_0
+      213: -1980982281230731523
+    second: CabraNormal_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,23 +113,23 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Goat_0
+      name: CabraNormal_0
       rect:
         serializedVersion: 2
-        x: 4
-        y: 12
-        width: 999
-        height: 381
+        x: 0
+        y: 2
+        width: 2688
+        height: 1263
       alignment: 9
-      pivot: {x: 0.9230145, y: 0.5015578}
+      pivot: {x: 0.93053883, y: 0.4928858}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 18c30fe1689585db0800000000000000
-      internalID: -4802990570011083647
+      spriteID: df636e46c132284e0800000000000000
+      internalID: -1980982281230731523
       vertices: []
       indices: 
       edges: []
@@ -138,7 +138,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: cfade7fd718ec6241885e75af7256d60
+    spriteID: 77b907adcf2f53b45a9b1f955d19aa66
     internalID: 0
     vertices: []
     indices: 
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Goat_0: -4802990570011083647
+      CabraNormal_0: -1980982281230731523
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
