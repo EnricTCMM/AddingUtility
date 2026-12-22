@@ -41,7 +41,7 @@ public class HealerBLACKBOARD : DynamicBlackboard
     public GameObject manaCrystal;
     public GameObject altar;
     [HideInInspector] public GameObject nearestStone;
-    [HideInInspector] public GameObject mostInjuredSoldier;
+    [HideInInspector] public GameObject soldierToHeal;
 
     public void Awake()
     {
@@ -112,14 +112,44 @@ public class HealerBLACKBOARD : DynamicBlackboard
 
     public void Sensor()
     {
-        mostInjuredSoldier = GetMostInjuredSoldier();
-        if (mostInjuredSoldier != null)
-            groupHealth = mostInjuredSoldier.GetComponent<SoldierBlackboard>().health;
-        else groupHealth = 100;
+        // Find the most injured soldier.
+        GameObject mostInjured = GetMostInjuredSoldier();
 
+        // Group health always reflects the lowest health.
+        groupHealth = mostInjured != null
+            ? mostInjured.GetComponent<SoldierBlackboard>().health
+            : 100f;
+
+        // Select the soldier to heal, applying hysteresis.
+        if (mostInjured == null)
+        {
+            soldierToHeal = null;
+        }
+        else if (soldierToHeal == null)
+        {
+            soldierToHeal = mostInjured;
+        }
+        else
+        {
+            float previousHealth =
+                soldierToHeal.GetComponent<SoldierBlackboard>().health;
+
+            // Keep the previous target if still injured and
+            // no more than 20 health points above the minimum.
+            if (previousHealth >= 100f ||
+                previousHealth - groupHealth > 20f)
+            {
+                soldierToHeal = mostInjured;
+            }
+        }
+
+        // Detect the nearest stone.
         nearestStone = GetNearestStone();
+
         if (nearestStone != null)
-            distanceToNearestStone = SensingUtils.DistanceToTarget(gameObject, nearestStone);
-        else distanceToNearestStone = stoneDetectionRadius + 1;
+            distanceToNearestStone =
+                SensingUtils.DistanceToTarget(gameObject, nearestStone);
+        else
+            distanceToNearestStone = stoneDetectionRadius + 1f;
     }
 }

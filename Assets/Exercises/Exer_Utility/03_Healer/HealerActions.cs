@@ -12,7 +12,7 @@ public class HealerActions
                 // retrieve the current most injured soldier
                 new LambdaAction(() =>
                 {
-                    blackboard.Put("_currentSold", blackboard.Get<GameObject>("mostInjuredSoldier"));
+                    blackboard.Put("_currentSold", blackboard.Get<GameObject>("soldierToHeal"));
                     return Status.SUCCEEDED;
                 }),
                 // go to the retrieved most injuried soldier
@@ -25,8 +25,8 @@ public class HealerActions
                     GameObject soldier = blackboard.Get<GameObject>("_currentSold");
                     soldier.SendMessage("OnHeal", toAdd);
                     gameObject.SendMessage("OnHeal");
-                    // important: (re)sensoring is necessary to update the contents of mostInjuredSoldier
-                    // or else mostInjuredSoldier will not be updated until the next sensory cycle
+                    // important: (re)sensoring is necessary to update the contents of soldierToHeal
+                    // or else soldierToHeal will not be updated until the next sensory cycle
                     gameObject.SendMessage("Sensor");
                     return Status.SUCCEEDED;
                 })
