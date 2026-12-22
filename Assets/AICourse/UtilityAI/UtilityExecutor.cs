@@ -13,7 +13,7 @@ namespace Utility
         private Action currentAction;
         public string actionName;
         public float currentScore;
-        public Status status;
+        public Status status = Status.LIMBO;
         public float scoringInterval = 0.2f;
 
         [TextArea(15, 45)]

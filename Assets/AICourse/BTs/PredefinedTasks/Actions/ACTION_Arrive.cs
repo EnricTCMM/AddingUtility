@@ -16,6 +16,9 @@ class ACTION_Arrive : Action
     }
 
     private MB_Arrive arrive;
+    
+    private GameObject target;
+    private float tolerance;
 
     public override void OnInitialize()
     {
@@ -26,13 +29,18 @@ class ACTION_Arrive : Action
                                        // OnTick will check if the target is within the tolerance
                                        // in keyTolerance
         arrive.slowdownRadius = blackboard.Get<float>(keySlowDownRadius);
+        
+        // keep values. They'll persist even if values bound to keys change
+        // (it also alleviates blackboard.Get calls)
+        target = arrive.target;
+        tolerance = blackboard.Get<float>(keyTolerance);
+        
         arrive.Enable();
     }
 
     public override Status OnTick()
     {
-        if (SensingUtils.DistanceToTarget(gameObject, blackboard.Get<GameObject>(keyTarget)) 
-                                           <= blackboard.Get<float>(keyTolerance))
+        if (SensingUtils.DistanceToTarget(gameObject, target) <= tolerance)
         {
             arrive.Disable();
             return Status.SUCCEEDED;

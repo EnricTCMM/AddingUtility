@@ -39,14 +39,14 @@ public class UT_Healer : UtilityActionSet
         Scorer healYourselfScorer = new Scorer("Heal Yourself Scorer", AggregationPolicy.MULTIPLY, selfHealthConsideration, canHealYourselfConsideration);
         
         // --- ABSORB MANA (depends on mana)
-        Consideration manaConsideration = new Consideration("mana", Curves.INVERTED_MEDIUM_EXPONENTIAL, "Mana Consideration");
+        Consideration manaConsideration = new Consideration("mana", Curves.INVERTED_MEDIUM_LOGARITHMIC, "Mana Consideration");
         
         // --- COLLECT STONE (depends on distance to nearest stone)
         // Maxium utility is 0.3 no matter how near the stone may be
         Consideration distanceToNearestStoneConsideration = new Consideration("distanceToNearestStone",
             (t) =>
             {
-                return Mathf.Max(0.3f, Curves.INVERTED_MEDIUM_LOGARITHMIC(t));
+                return Mathf.Min(0.3f, Curves.INVERTED_MEDIUM_LOGARITHMIC(t));
             } ,
             "Distance to Nearest Stone Consideration");
         

@@ -9,15 +9,25 @@ public class HealerActions
         public override void OnConstruction()
         {
             root = new Sequence(
-                // go to the most injuried soldier
-                new ACTION_Arrive("mostInjuredSoldier"),
-                // heal the soldier and pay the mana price
+                // retrieve the current most injured soldier
+                new LambdaAction(() =>
+                {
+                    blackboard.Put("_currentSold", blackboard.Get<GameObject>("mostInjuredSoldier"));
+                    return Status.SUCCEEDED;
+                }),
+                // go to the retrieved most injuried soldier
+                new ACTION_Arrive("_currentSold"),
+                // heal the soldier after the required time and pay the mana price
+                new ACTION_WaitForSeconds("healTime"),
                 new LambdaAction(() =>
                 {
                     float toAdd = blackboard.Get<float>("healthIncrementPerHeal");
-                    GameObject soldier = blackboard.Get<GameObject>("mostInjuredSoldier");
+                    GameObject soldier = blackboard.Get<GameObject>("_currentSold");
                     soldier.SendMessage("OnHeal", toAdd);
                     gameObject.SendMessage("OnHeal");
+                    // important: (re)sensoring is necessary to update the contents of mostInjuredSoldier
+                    // or else mostInjuredSoldier will not be updated until the next sensory cycle
+                    gameObject.SendMessage("Sensor");
                     return Status.SUCCEEDED;
                 })
             );
@@ -65,14 +75,24 @@ public class HealerActions
         public override void OnConstruction()
         {
             root = new Sequence(
+                // retrieve the nearest stone
+                new LambdaAction(() =>
+                {
+                    blackboard.Put("_currentStone", blackboard.Get<GameObject>("nearestStone"));
+                    return Status.SUCCEEDED;
+                }),
                 // just go to the nearest stone
-                new ACTION_Arrive("nearestStone"),
+                new ACTION_Arrive("_currentStone"),
                 // destroy and accumulate
                 new LambdaAction(() =>
                     {
-                        GameObject stone = blackboard.Get<GameObject>("nearestStone");
+                        GameObject stone = blackboard.Get<GameObject>("_currentStone");
+                        stone.tag = "Untagged";
                         GameObject.Destroy(stone);
                         gameObject.SendMessage("OnCollectStone");
+                        // important: (re)sensoring is necessary to update the contents of nearestStone
+                        // or else nearestStone will not be updated until the next sensory cycle
+                        gameObject.SendMessage("Sensor");
                         return Status.SUCCEEDED;
                     }
                 )

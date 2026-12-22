@@ -6,17 +6,19 @@ public class HealerBLACKBOARD : DynamicBlackboard
     [Header("Health")] 
     [Range(0f, 100f)] public float groupHealth = 100f;
     [Range(0f, 100f)] public float selfHealth = 100f;
+    public float damageQuantum = 10f;
 
     [Header("Mana")] 
     [Range(0f, 100f)] public float mana = 100f;
     public float manaRecoveryRate = 10f;
-    public float healManaCost = 20f;
-    public float selfHealManaCost = 15f;
+    public float healManaCost = 5f;
+    public float selfHealManaCost = 5f;
 
     [Header("Healing")] 
-    public float healthIncrementPerHeal = 30f;
-    public float selfHealthIncrementPerHeal = 25f;
-    public float selfHealTime = 10f;
+    public float healthIncrementPerHeal = 10f;
+    public float selfHealthIncrementPerHeal = 15f;
+    public float healTime = 1f;
+    public float selfHealTime = 3f;
     // a couple of calculated boolean-like properties, useful in vetoes.
     [Range(0,1)] public float canHealSoldier => mana >= healManaCost ? 1 : 0;
     [Range(0,1)] public float canHealSelf => mana >= selfHealManaCost ? 1 : 0;
@@ -41,6 +43,11 @@ public class HealerBLACKBOARD : DynamicBlackboard
     [HideInInspector] public GameObject nearestStone;
     [HideInInspector] public GameObject mostInjuredSoldier;
 
+    public void Awake()
+    {
+        Sensor();
+    }
+    
     public void Update()
     {
         // every sensor interval 
@@ -72,6 +79,11 @@ public class HealerBLACKBOARD : DynamicBlackboard
     public void AbsorbMana()
     {
         mana = Mathf.Min(100f, mana + manaRecoveryRate * Time.deltaTime);
+    }
+    
+    public void OnDamage ()
+    {
+        selfHealth = Mathf.Max(0f, selfHealth - damageQuantum);
     }
 
     public GameObject GetMostInjuredSoldier()

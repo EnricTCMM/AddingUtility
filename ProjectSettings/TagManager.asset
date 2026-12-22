@@ -40,6 +40,7 @@ TagManager:
   - COHESIVE
   - CABBAGE
   - BUG
+  - STONE
   layers:
   - Default
   - TransparentFX
