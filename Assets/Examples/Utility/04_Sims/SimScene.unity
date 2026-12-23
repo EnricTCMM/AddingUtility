@@ -1414,6 +1414,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!224 &903278949 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 667388130546270692, guid: 5cddfb4fcde034a4ab3cc7d27bcfaaaa, type: 3}
@@ -1653,7 +1654,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3893975232776243450, guid: 755333095287db449a70215cd1672f26, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 260
+      value: 178.1
       objectReference: {fileID: 0}
     - target: {fileID: 3893975232776243450, guid: 755333095287db449a70215cd1672f26, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1689,7 +1690,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3893975232776243450, guid: 755333095287db449a70215cd1672f26, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -84.1
+      value: -84
       objectReference: {fileID: 0}
     - target: {fileID: 3893975232776243450, guid: 755333095287db449a70215cd1672f26, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -2961,7 +2962,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3893975232776243450, guid: 755333095287db449a70215cd1672f26, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -126
+      value: -84.95
       objectReference: {fileID: 0}
     - target: {fileID: 3893975232776243450, guid: 755333095287db449a70215cd1672f26, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -3053,6 +3054,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7b4045c24e47f8e4eb7ce61d48a61681, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StartStopController
+  startOff: 1
 --- !u!114 &1988702487 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 3613996177280423916, guid: b9f16d79adde0f947a862b2a50f9c031, type: 3}

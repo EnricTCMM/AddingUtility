@@ -5890,7 +5890,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: d24bafbf497ca15469f8f2bb0864592c, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -7036,6 +7036,7 @@ MonoBehaviour:
   timeToDesiredAngularSpeed: 0.1
   currentVelocity: {x: 0, y: 0, z: 0}
   currentAngularSpeed: 0
+  currentStep: 0
 --- !u!1 &1148631993
 GameObject:
   m_ObjectHideFlags: 0
@@ -12821,7 +12822,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: a161f462ee5a8c34d8556acd7e57c299, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}

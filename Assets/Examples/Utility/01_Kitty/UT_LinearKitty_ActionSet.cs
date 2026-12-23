@@ -12,9 +12,9 @@ public class UT_LinearKitty_ActionSet : UtilityActionSet
         // ==========================================
         // 1. ACTION INSTANTIATION
         // ==========================================
-        Action feedAction = ScriptableObject.CreateInstance<FeedAction>();
-        Action sleepAction = ScriptableObject.CreateInstance<SleepAction>();
-        Action playAction = ScriptableObject.CreateInstance<PlayAction>();
+        Action feedAction = ScriptableObject.CreateInstance<KittyActions.FeedAction>();
+        Action sleepAction = ScriptableObject.CreateInstance<KittyActions.SleepAction>();
+        Action playAction = ScriptableObject.CreateInstance<KittyActions.PlayAction>();
         feedAction.Name = "FEED";
         sleepAction.Name = "SLEEP";
         playAction.Name = "PLAY";
@@ -55,60 +55,5 @@ public class UT_LinearKitty_ActionSet : UtilityActionSet
         SetInertia(sleepAction, 0.65f); // Vey high inertia: do not wake up easily (sleep soundly)
         SetInertia(playAction, 0.25f);  // Not easily distracted from playing
     }
-
-    class FeedAction : BehaviourTree
-    {
-        public override void OnConstruction()
-        {
-            KittyBlackboard kbb = (KittyBlackboard)blackboard;
-            
-            root = new Sequence(
-                new ACTION_Arrive("Food"), // go where food is
-                // let's say it takes some 3 seconds for Kitty to get completely satiated
-                new ACTION_WaitForSeconds("3"),
-                new LambdaAction(() => { kbb.hunger = 0;
-                    return Status.SUCCEEDED;
-                })
-            );
-        }
-    }
-
-    class SleepAction : BehaviourTree
-    {
-        public override void OnConstruction()
-        {
-            KittyBlackboard kbb = (KittyBlackboard)blackboard;
-            
-            root = new Sequence(
-                new ACTION_Arrive("Mat"),
-                new LambdaAction(() => { 
-                    kbb.RestABit(); 
-                    if (kbb.fatigue == 0) return  Status.SUCCEEDED;
-                    else return Status.RUNNING;
-                })
-            );
-        }
-    }
-    
-    class PlayAction : BehaviourTree
-    {
-        public override void OnConstruction()
-        {
-            KittyBlackboard kbb = (KittyBlackboard)blackboard;
-            
-            root = new Sequence(
-                new ACTION_Arrive("Wool"),
-                new LambdaAction(() =>
-                {
-                    kbb.PlayABit();
-                    if (kbb.boredom == 0) return  Status.SUCCEEDED;
-                    else return Status.RUNNING;
-                })
-            );
-        }
-    }
     
 } // UtilityActionSet ends here
-
-// ACTION DEFINITION HERE 
-// Actions defined here may name-collide with actions defined elsewhere 

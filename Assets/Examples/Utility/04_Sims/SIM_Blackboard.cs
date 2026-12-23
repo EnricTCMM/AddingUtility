@@ -47,14 +47,10 @@ public class SIM_Blackboard : DynamicBlackboard
     public bool sleeping = false;
     
     // simplify access to deltas 
-    public float deltaHours
-    {
-        get { return dayNightCycler.deltaHours; }
-    }
-    public float deltaMinutes
-    {
-        get { return dayNightCycler.deltaMinutes; }
-    }
+
+    public float deltaHours => dayNightCycler.deltaHours;
+    public float deltaMinutes => dayNightCycler.deltaMinutes;
+    
 
     void Awake()
     {
