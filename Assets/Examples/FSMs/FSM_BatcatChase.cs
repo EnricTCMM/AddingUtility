@@ -38,6 +38,7 @@ public class FSM_BatcatChase : FiniteStateMachine
          * been exited. */
         arrive.Disable();
         pursue.Disable();
+        GetComponent<Pulsate>().StopPulsate();
         base.OnExit();
     }
 
@@ -62,14 +63,22 @@ public class FSM_BatcatChase : FiniteStateMachine
         );
 
         State RESTING = new State("RESTING",
-            () => { restingTime = 0; },
-            () => { restingTime += Time.deltaTime; }, 
-            () => { } 
+            () =>
+            {
+                restingTime = 0; 
+                GetComponent<Pulsate>().StartPulsate();
+            },
+            () => { restingTime += Time.deltaTime; },
+            () =>
+            {
+                gameObject.GetComponent<Pulsate>().StopPulsate();
+            } 
         );
 
         State TRANSPORTING = new State("TRANSPORTING",
             () => { mouse.transform.parent = transform;
-                    mouse.tag = "TRAPPED_MOUSE"; 
+                    mouse.tag = "TRAPPED_MOUSE";
+                    mouse.GetComponent<MotorManager>().SuspendMotion();
                     arrive.target = blackboard.jail; arrive.Enable(); }, 
             () => { }, 
             () => { mouse.transform.parent = null; arrive.Disable(); }  

@@ -1998,6 +1998,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4969666634494053401, guid: 117f0c9d991311544bd0608bb4a5f821, type: 3}
+      propertyPath: attractor
+      value: 
+      objectReference: {fileID: 940822832}
+    - target: {fileID: 4969666634494053401, guid: 117f0c9d991311544bd0608bb4a5f821, type: 3}
       propertyPath: showWanderGizmos
       value: 0
       objectReference: {fileID: 0}
@@ -2010,6 +2014,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1672749211}
     - target: {fileID: 7306962230172259506, guid: 117f0c9d991311544bd0608bb4a5f821, type: 3}
+      propertyPath: maxPursuingTime
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 7306962230172259506, guid: 117f0c9d991311544bd0608bb4a5f821, type: 3}
       propertyPath: mouseReachedRadius
       value: 5
       objectReference: {fileID: 0}
@@ -2020,8 +2028,31 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1090103913225115113, guid: 117f0c9d991311544bd0608bb4a5f821, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1699848575}
   m_SourcePrefab: {fileID: 100100000, guid: 117f0c9d991311544bd0608bb4a5f821, type: 3}
+--- !u!1 &1699848574 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1090103913225115113, guid: 117f0c9d991311544bd0608bb4a5f821, type: 3}
+  m_PrefabInstance: {fileID: 1699848573}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1699848575
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1699848574}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e84aeb900efc864089699c950bf6aac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pulsate
+  amplitude: 0.15
+  frequency: 0.5
+  initiallyActive: 0
 --- !u!1 &1743381679
 GameObject:
   m_ObjectHideFlags: 0

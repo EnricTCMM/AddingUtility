@@ -36,7 +36,7 @@ public class FSM_MouseAware : FiniteStateMachine
     {
         /* Write here the FSM exiting code. This code is execute every time the FSM is exited.
          * It's equivalent to the on exit actionName of any state 
-         * Usually this code turns off behaviours that shouldn't be on when one the FSM has
+         * Usually this code turns off behaviours that shouldn't be on once the FSM has
          * been exited. */
 
         motorManager.maxSpeed = normalSpeed;

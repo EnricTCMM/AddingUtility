@@ -35,6 +35,8 @@ public class FSM_BatcatFeed : FiniteStateMachine
         // turn off motor behaviours that this machine may have turned on
         wanderAround.enabled = false;
         arrive.enabled = false;
+        // stop the shake effect on the trashcan 
+        if (trashcan != null) trashcan.GetComponent<Shake>().StopShake();
         base.OnExit();
     }
 
@@ -56,9 +58,15 @@ public class FSM_BatcatFeed : FiniteStateMachine
         );
 
         State RUMMAGING = new State("RUMMAGING",
-            () => { elapsedTime = 0; },
+            () =>
+            {
+                elapsedTime = 0; 
+                trashcan.GetComponent<Shake>().StartShake();
+            },
             () => { elapsedTime += Time.deltaTime; },
             () => {
+                // stop the shake effect on the trashcan 
+                trashcan.GetComponent<Shake>().StopShake();
                 // when exiting rummaging create a sardine and "hold" it
                 sardine = Instantiate(blackboard.sardinePrefab);
                 sardine.transform.parent = gameObject.transform;

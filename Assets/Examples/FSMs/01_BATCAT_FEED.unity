@@ -1318,6 +1318,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1023899404}
   - component: {fileID: 1023899403}
+  - component: {fileID: 1023899405}
   m_Layer: 0
   m_Name: TrashCan
   m_TagString: TRASH_CAN
@@ -1399,6 +1400,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1023899405
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1023899402}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b6d5bf7010b4c2aa7f5edff79fe2e87, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Shake
+  amplitude: 3
+  frequency: 15
 --- !u!1 &1043622625
 GameObject:
   m_ObjectHideFlags: 0
@@ -1547,6 +1562,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1300973289}
   - component: {fileID: 1300973288}
+  - component: {fileID: 1300973290}
   m_Layer: 0
   m_Name: TrashCan (1)
   m_TagString: TRASH_CAN
@@ -1628,6 +1644,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1300973290
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1300973287}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b6d5bf7010b4c2aa7f5edff79fe2e87, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Shake
+  amplitude: 3
+  frequency: 15
 --- !u!1 &1431760541
 GameObject:
   m_ObjectHideFlags: 0
@@ -2372,6 +2402,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2119163917}
   - component: {fileID: 2119163916}
+  - component: {fileID: 2119163918}
   m_Layer: 0
   m_Name: TrashCan (2)
   m_TagString: TRASH_CAN
@@ -2453,6 +2484,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2119163918
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2119163915}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b6d5bf7010b4c2aa7f5edff79fe2e87, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Shake
+  amplitude: 3
+  frequency: 15
 --- !u!1001 &5743603057116111494
 PrefabInstance:
   m_ObjectHideFlags: 0
